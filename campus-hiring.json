@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-30T20:19:52+08:00",
-  "count": 12856,
+  "updatedAt": "2026-11-30T20:23:30+08:00",
+  "count": 12857,
   "items": [
     {
       "id": "03561be61dbc",
@@ -2029,7 +2029,7 @@
       "openAt": ""
     },
     {
-      "id": "dfe4a09254d5",
+      "id": "46db16d8afcd",
       "company": "岚岫科技",
       "updatedAt": "2026-11-27",
       "deadline": "招满为止",
@@ -2046,7 +2046,7 @@
       "announcementUrl": "https://mp.weixin.qq.com/s/fTz_oQ3JBYrhbptRjI1s3A",
       "applyUrl": "https://zhaotalent-lanxiu.ihr.tencent-cloud.com/campus/jobs",
       "status": "待投递",
-      "openAt": ""
+      "openAt": "2026/11/25"
     },
     {
       "id": "886665a57365",
@@ -3157,6 +3157,26 @@
       "openAt": "2026/11/24"
     },
     {
+      "id": "627a68d90eaa",
+      "company": "淘米",
+      "updatedAt": "2026-11-27",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [],
+      "targetCohort": "2027届",
+      "companyType": "民营",
+      "industry": "信息技术/互联网与人工智能",
+      "positions": "游戏策划、游戏服务器端开发工程师、角色原画师、精灵原画师、场景原画师、3D特效师、2D动画师、TA、游戏营销",
+      "city": "上海",
+      "announcementUrl": "https://mp.weixin.qq.com/s/FVcMhCJp_arFZWPXWopWNA",
+      "applyUrl": "https://campus.51job.com/taomee/about.html",
+      "status": "待投递",
+      "openAt": "2026/11/26"
+    },
+    {
       "id": "6b4878f0ed2c",
       "company": "合肥市轨道交通集团有限公司",
       "updatedAt": "2026-11-26",
@@ -3875,7 +3895,7 @@
       "openAt": "2026/11/21"
     },
     {
-      "id": "dfe5a93d181b",
+      "id": "91f5d2f49200",
       "company": "大藤峡公司",
       "updatedAt": "2026-11-26",
       "deadline": "2026-12-11",
@@ -3889,10 +3909,10 @@
       "targetCohort": "2027届",
       "companyType": "国企",
       "industry": "房地产与建筑",
-      "positions": "详见投递页",
-      "city": "桂平",
+      "positions": "本次招聘共计10人、其中经营部合规管理岗1人、调度中心网络安全岗1人、发电厂、枢纽中心、船闸中心等电气管理岗3人、船闸中心等运维管理岗3人、船闸中心等水工管理岗2人。",
+      "city": "广西南宁",
       "announcementUrl": "https://mp.weixin.qq.com/s/RMwWYk1AnSkBmiMaQP_GWw",
-      "applyUrl": "http://www.datengxia.com.cn/xwzx/tzgg/202611/t20261118_143108.htm&xrVhMtwU66NQ=1795440236225",
+      "applyUrl": "http://www.datengxia.com.cn/xwzx/tzgg/202611/t20261118_143108.htm?sessionid=",
       "status": "待投递",
       "openAt": "2026/11/20"
     },
