@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-01T19:52:52+08:00",
-  "count": 12868,
+  "updatedAt": "2026-12-01T20:00:16+08:00",
+  "count": 12882,
   "items": [
     {
       "id": "21c919ae1fc6",
@@ -1113,6 +1113,296 @@
       "applyUrl": "https://app.mokahr.com/campus-recruitment/hengrui/148744?locale=zh-CN#",
       "status": "待投递",
       "openAt": "2026/11/27"
+    },
+    {
+      "id": "b3a99c83bf67",
+      "company": "天岳先进",
+      "updatedAt": "2026-11-30",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [],
+      "targetCohort": "2027届",
+      "companyType": "民营",
+      "industry": "制造业/电子半导体",
+      "positions": "材料/物理/化学方向、机械/自动化方向、行政/人力/财经、校级优秀干部",
+      "city": "上海,济南,济宁,马来西亚",
+      "announcementUrl": "https://mp.weixin.qq.com/s/E6wJqW6QBf_SHPGaPr7Rww",
+      "applyUrl": "https://app.mokahr.com/campus-recruitment/sicc/140187?sourceToken=7ef62e0969c63e8729b2f14e03312f62#",
+      "status": "待投递",
+      "openAt": "2026/11/27"
+    },
+    {
+      "id": "c26b83b85a3a",
+      "company": "康冠科技",
+      "updatedAt": "2026-11-30",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [],
+      "targetCohort": "2027届",
+      "companyType": "民营",
+      "industry": "制造业/电子半导体",
+      "positions": "详见投递页",
+      "city": "深圳,惠州",
+      "announcementUrl": "https://mp.weixin.qq.com/s/gpRD2C_FC9Q93T85frGzZQ",
+      "applyUrl": "https://careerktc.zhiye.com/campus/jobs",
+      "status": "待投递",
+      "openAt": "2026/11/27"
+    },
+    {
+      "id": "3415c1bec803",
+      "company": "阳光保险-热招岗位",
+      "updatedAt": "2026-11-30",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [
+        "超多hc"
+      ],
+      "targetCohort": "2027届",
+      "companyType": "民营",
+      "industry": "银行与金融",
+      "positions": "下属各部门岗位、具体见官方公告及投递方式链接",
+      "city": "全国",
+      "announcementUrl": "https://mp.weixin.qq.com/s/M1-oFI0GYxPXIzg--3B43A",
+      "applyUrl": "https://sunzhaopin.sinosig.com/custom/ygbxHr?hideMenu=1",
+      "status": "待投递",
+      "openAt": "2026/11/27"
+    },
+    {
+      "id": "f1200bc4bd69",
+      "company": "美牛科技",
+      "updatedAt": "2026-11-30",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [],
+      "targetCohort": "2027届",
+      "companyType": "民营",
+      "industry": "品牌与消费",
+      "positions": "门店管培生",
+      "city": "杭州",
+      "announcementUrl": "https://mp.weixin.qq.com/s/ooVcANlajVZCl3ZP7bEJVg",
+      "applyUrl": "https://mp.weixin.qq.com/s/ooVcANlajVZCl3ZP7bEJVg",
+      "status": "待投递",
+      "openAt": "2026/11/27"
+    },
+    {
+      "id": "2909b91d0ad4",
+      "company": "莉莉丝",
+      "updatedAt": "2026-11-30",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [
+        "行业独角兽"
+      ],
+      "targetCohort": "2027届",
+      "companyType": "民营",
+      "industry": "信息技术/互联网与人工智能",
+      "positions": "客户端开发工程师、服务器开发工程师、增长算法工程师、系统策划、战斗策划、美宣原画设计师、海外广告创意策划专员、战略研究员、测试开发工程师、内控专员",
+      "city": "上海,北京",
+      "announcementUrl": "https://mp.weixin.qq.com/s/1el4qs-2XsfbvWKDFCDxsQ",
+      "applyUrl": "https://lilithgames.jobs.feishu.cn/campus",
+      "status": "待投递",
+      "openAt": "2026/11/30"
+    },
+    {
+      "id": "1b4377870701",
+      "company": "是石科技",
+      "updatedAt": "2026-11-30",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [],
+      "targetCohort": "2027届",
+      "companyType": "民营",
+      "industry": "信息技术/互联网与人工智能",
+      "positions": "推理引擎研发工程师、大模型推理平台开发工程师、后端开发工程师、模型推理优化工程师",
+      "city": "北京,上海",
+      "announcementUrl": "https://mp.weixin.qq.com/s/y5vs9K75ubK5Z0vYEicfIA",
+      "applyUrl": "https://mp.weixin.qq.com/s/y5vs9K75ubK5Z0vYEicfIA",
+      "status": "待投递",
+      "openAt": "2026/11/27"
+    },
+    {
+      "id": "983966ce8206",
+      "company": "科锐国际-急招岗位",
+      "updatedAt": "2026-11-30",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [
+        "超多hc"
+      ],
+      "targetCohort": "2027届",
+      "companyType": "民营",
+      "industry": "咨询与专业服务",
+      "positions": "人力资源顾问培训生",
+      "city": "锦州,苏州,上海,天津,长沙,武汉,成都,大连",
+      "announcementUrl": "https://mp.weixin.qq.com/s/-k5mzfOWDC_fDDvm2-x0jw",
+      "applyUrl": "https://app.mokahr.com/campus-recruitment/careerintlinc/46955?sessionid=#/jobs?commitment[0]=%E5%85%A8%E8%81%8C&keyword=&page=1&anchorName=jobsList&location[0]=%E9%94%A6%E5%B7%9E%E5%B8%82&location[1]=%E8%8B%8F%E5%B7%9E%E5%B8%82&location[2]",
+      "status": "待投递",
+      "openAt": "2026/11/30"
+    },
+    {
+      "id": "0508dc05a8c0",
+      "company": "珑光智能",
+      "updatedAt": "2026-11-30",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [],
+      "targetCohort": "2027届",
+      "companyType": "民营",
+      "industry": "制造业/智能制造与装备",
+      "positions": "机械工程师、图像算法工程师、软件工程师",
+      "city": "苏州",
+      "announcementUrl": "https://mp.weixin.qq.com/s/5vBHPo3IexF4dwjRG3GZjg",
+      "applyUrl": "https://mp.weixin.qq.com/s/5vBHPo3IexF4dwjRG3GZjg",
+      "status": "待投递",
+      "openAt": "2026/11/27"
+    },
+    {
+      "id": "7587aa6e0f66",
+      "company": "国轩高科-职能管理类",
+      "updatedAt": "2026-11-30",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [],
+      "targetCohort": "2027届",
+      "companyType": "民营",
+      "industry": "制造业/汽车与新能源",
+      "positions": "2027届财务管培生、战略运营专业师、HRBP专业师、项目管理、销售管理专业师、海外市场营销、总经办助理",
+      "city": "合肥,上海,柳州,其他",
+      "announcementUrl": "https://mp.weixin.qq.com/s/Z7ucokvIIQFFBi8fBbL5Uw",
+      "applyUrl": "https://gotion.zhiye.com/campus",
+      "status": "待投递",
+      "openAt": "2026/11/29"
+    },
+    {
+      "id": "cb3ee57b1e04",
+      "company": "国轩高科-工程技术类",
+      "updatedAt": "2026-11-30",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [],
+      "targetCohort": "2027届",
+      "companyType": "民营",
+      "industry": "制造业/汽车与新能源",
+      "positions": "PACK质量工程师、质量工程师、电池系统测试工程师、ASPICE工程师、BMS现场应用工程师、MES工程师、视觉工程师、NPI工程师、成本对标工程师、电芯工艺工程师、产品工艺工程师、工艺工程师、产品结构工程师、技术工程师、电气工程师、材料/电芯/pack设备工程师、设备工程师",
+      "city": "上海,合肥,柳州,青岛",
+      "announcementUrl": "https://mp.weixin.qq.com/s/dLsx_UiL56PuuGkYq07uQg",
+      "applyUrl": "https://gotion.zhiye.com/campus",
+      "status": "待投递",
+      "openAt": "2026/11/29"
+    },
+    {
+      "id": "00c9676e59ab",
+      "company": "精智达-重点岗位专场",
+      "updatedAt": "2026-11-30",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [
+        "超多hc"
+      ],
+      "targetCohort": "2027届",
+      "companyType": "民营",
+      "industry": "制造业/电子半导体",
+      "positions": "AE工程师、FPGA工程师、FPGA验证工程师、精密温控工程师",
+      "city": "上海,合肥,深圳,武汉,南京",
+      "announcementUrl": "https://mp.weixin.qq.com/s/JU8TszVTi5gzC5XLgPEjVA",
+      "applyUrl": "https://app.mokahr.com/campus-recruitment/seichitech/140888?locale=zh-CN#",
+      "status": "待投递",
+      "openAt": "2026/11/30"
+    },
+    {
+      "id": "5f43d61e1771",
+      "company": "教育科学出版社",
+      "updatedAt": "2026-11-30",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [],
+      "targetCohort": "2027届",
+      "companyType": "国企",
+      "industry": "教育",
+      "positions": "本次公开招聘5人、其中物理编辑1人、科学编辑1人、理工科编辑2人、文科编辑1人",
+      "city": "北京",
+      "announcementUrl": "https://mp.weixin.qq.com/s/_5z19sjb1kEk0znY7IIfbQ",
+      "applyUrl": "https://jybzp.chsi.com.cn/home/bul/announcement/ox46z75cse945nsd",
+      "status": "待投递",
+      "openAt": "2026/11/24"
+    },
+    {
+      "id": "9b9833c4d743",
+      "company": "华夏基金",
+      "updatedAt": "2026-11-30",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [],
+      "targetCohort": "2027届",
+      "companyType": "其他",
+      "industry": "银行与金融",
+      "positions": "机构客户经理、银行渠道经理、券商渠道经理、AI应用开发工程师、大模型算法工程师、研究员、财富顾问",
+      "city": "北京,南京,成都,济南,武汉,杭州,上海,深圳,广州",
+      "announcementUrl": "https://mp.weixin.qq.com/s/ahgWxIaV2Bj9XavwaPExmA",
+      "applyUrl": "https://chinaamc.zhiye.com/yjszw?sessionid=",
+      "status": "待投递",
+      "openAt": "2026/11/30"
+    },
+    {
+      "id": "09fde1951297",
+      "company": "国轩高科-产品研发类",
+      "updatedAt": "2026-11-30",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [
+        "超多hc"
+      ],
+      "targetCohort": "2027届",
+      "companyType": "民营",
+      "industry": "制造业/汽车与新能源",
+      "positions": "电芯体系研发工程师、铁锂材料研发工程师、负极材料研发工程师、材料测评研发工程师、隔膜研发工程师、功能安全研发工程师、BMS应用层软件研发工程师、电芯设计研发工程师、电芯研发工程师、电芯工艺研发工程师、钠电工艺研发工程师、钠电体系研发工程师、凝胶电解质研发工程师、固态电解质研发工程师、锂金属电池研发工程师",
+      "city": "合肥",
+      "announcementUrl": "https://mp.weixin.qq.com/s/EdvSm5THM7cPUIrqjLoo0A",
+      "applyUrl": "https://gotion.zhiye.com/campus",
+      "status": "待投递",
+      "openAt": "2026/11/29"
     },
     {
       "id": "3b2dd3709c71",
@@ -107402,7 +107692,7 @@
       "openAt": "2026/9/17"
     },
     {
-      "id": "5f607c86606e",
+      "id": "585b7099d8f2",
       "company": "恒瑞医药",
       "updatedAt": "2026-09-19",
       "deadline": "招满为止",
@@ -107412,7 +107702,7 @@
       ],
       "tags": [],
       "targetCohort": "2027届",
-      "companyType": "其他",
+      "companyType": "民营",
       "industry": "医药与医疗",
       "positions": "研发、临床、营销、生产、职能",
       "city": "全国",
@@ -168081,7 +168371,7 @@
       "openAt": "2026/8/31"
     },
     {
-      "id": "0e244a9b6b85",
+      "id": "b1829de97679",
       "company": "天岳先进",
       "updatedAt": "2026-09-02",
       "deadline": "招满为止",
@@ -168091,7 +168381,7 @@
       ],
       "tags": [],
       "targetCohort": "2027届",
-      "companyType": "其他",
+      "companyType": "民营",
       "industry": "制造业/电子半导体",
       "positions": "专业技术、行政、财经等岗位",
       "city": "上海,济南,济宁,海外",
