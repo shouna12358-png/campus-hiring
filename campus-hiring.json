@@ -1,7 +1,273 @@
 {
-  "updatedAt": "2026-12-06T19:21:57+08:00",
-  "count": 13120,
+  "updatedAt": "2026-12-08T11:28:52+08:00",
+  "count": 13130,
   "items": [
+    {
+      "id": "da4071c1c219",
+      "company": "中核运维技术有限公司",
+      "updatedAt": "2026-12-07",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [],
+      "targetCohort": "2027届",
+      "companyType": "央企",
+      "industry": "房地产与建筑",
+      "positions": "大修工程师、设备管理工程师、技术支持工程师、综合职能岗",
+      "city": "杭州,嘉兴,连云港,福州,昌江黎族自治县,台州,漳州,葫芦岛,宁波,大连",
+      "announcementUrl": "https://mp.weixin.qq.com/s/cX3BM_gk2XuvqAxEA6BumA",
+      "applyUrl": "https://cnnc.zhiye.com/custom/index",
+      "status": "待投递",
+      "openAt": "2026/12/2"
+    },
+    {
+      "id": "035718bb7a9e",
+      "company": "至誉科技股份有限公司",
+      "updatedAt": "2026-12-07",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [],
+      "targetCohort": "2027届",
+      "companyType": "合资",
+      "industry": "制造业/电子半导体",
+      "positions": "固件开发工程师、软件开发工程师、销售工程师、测试工程师",
+      "city": "武汉,上海,北京,深圳",
+      "announcementUrl": "https://mp.weixin.qq.com/s/UEVgecELW9fqkJXnT5vMCQ",
+      "applyUrl": "https://mp.weixin.qq.com/s/UEVgecELW9fqkJXnT5vMCQ",
+      "status": "待投递",
+      "openAt": "2026/12/2"
+    },
+    {
+      "id": "39e997fc390e",
+      "company": "日照银行股份有限公司",
+      "updatedAt": "2026-12-07",
+      "deadline": "2026-12-08",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [],
+      "targetCohort": "2027届",
+      "companyType": "国企",
+      "industry": "银行与金融",
+      "positions": "博士研究生岗、管理培训生岗、管理培训生、柜员岗、业务营销岗、信息科技岗",
+      "city": "日照,青岛,济南,临沂,潍坊,济宁,枣庄,威海,烟台,聊城",
+      "announcementUrl": "https://mp.weixin.qq.com/s/BBzJi6Og15vQbEYbSZIXxA",
+      "applyUrl": "https://rizhaobank2027.zhaopin.com",
+      "status": "待投递",
+      "openAt": "2026/12/1"
+    },
+    {
+      "id": "df193a4a0cf8",
+      "company": "国家外汇管理局中央外汇业务中心",
+      "updatedAt": "2026-12-07",
+      "deadline": "2026-12-25",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [],
+      "targetCohort": "2027届",
+      "companyType": "事业单位",
+      "industry": "银行与金融",
+      "positions": "详见投递页",
+      "city": "北京",
+      "announcementUrl": "https://mp.weixin.qq.com/s/zGlfzys8pmZd2EeF8ah5NQ",
+      "applyUrl": "https://wecruit.hotjob.cn/SU6448bc7c0dcad440a3184a03/mc/position/campus",
+      "status": "待投递",
+      "openAt": "2026/12/4"
+    },
+    {
+      "id": "2019b41f1e35",
+      "company": "山东九甲农业有限公司",
+      "updatedAt": "2026-12-07",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [],
+      "targetCohort": "2027届",
+      "companyType": "民营",
+      "industry": "待分类",
+      "positions": "作物经理-后期岗、产品推广员、区域销售经理",
+      "city": "滨州",
+      "announcementUrl": "https://mp.weixin.qq.com/s/xyDqpYyKPrXKLf0TO7Dm8g",
+      "applyUrl": "https://mp.weixin.qq.com/s/xyDqpYyKPrXKLf0TO7Dm8g",
+      "status": "待投递",
+      "openAt": "2026/12/2"
+    },
+    {
+      "id": "65c9e14b6ce3",
+      "company": "阳江农村商业银行股份有限公司",
+      "updatedAt": "2026-12-07",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [],
+      "targetCohort": "2027届",
+      "companyType": "民营",
+      "industry": "银行与金融",
+      "positions": "详见投递页",
+      "city": "阳江",
+      "announcementUrl": "https://mp.weixin.qq.com/s/S7M8PArQ_22BwQ36XJnxKA",
+      "applyUrl": "https://2027gdrc.iguopin.com",
+      "status": "待投递",
+      "openAt": "2026/12/2"
+    },
+    {
+      "id": "dd81e38f5dd1",
+      "company": "山西银光华盛镁业股份有限公司",
+      "updatedAt": "2026-12-07",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [
+        "超多hc"
+      ],
+      "targetCohort": "2027届",
+      "companyType": "民营",
+      "industry": "制造业/智能制造与装备",
+      "positions": "行政人员、英语翻译、法务、人力资源管理",
+      "city": "运城",
+      "announcementUrl": "https://mp.weixin.qq.com/s/qvexNcPQoEwwVL8tAySPiQ",
+      "applyUrl": "https://mp.weixin.qq.com/s/qvexNcPQoEwwVL8tAySPiQ",
+      "status": "待投递",
+      "openAt": ""
+    },
+    {
+      "id": "87a069e226db",
+      "company": "睿远基金管理有限公司",
+      "updatedAt": "2026-12-07",
+      "deadline": "招满为止",
+      "type": "秋招提前批",
+      "typeTags": [
+        "秋招提前批"
+      ],
+      "tags": [
+        "超多hc"
+      ],
+      "targetCohort": "2027届",
+      "companyType": "民营",
+      "industry": "银行与金融",
+      "positions": "权益研究岗",
+      "city": "上海",
+      "announcementUrl": "https://mp.weixin.qq.com/s/mopzwOoXP3EzrlR08BoM2Q",
+      "applyUrl": "https://mp.weixin.qq.com/s/mopzwOoXP3EzrlR08BoM2Q",
+      "status": "待投递",
+      "openAt": "2026/12/1"
+    },
+    {
+      "id": "5d4997e1d902",
+      "company": "深能南京能源控股有限公司",
+      "updatedAt": "2026-12-07",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [],
+      "targetCohort": "2027届",
+      "companyType": "国企",
+      "industry": "制造业/化工与新材料",
+      "positions": "管培生、综合经营工程师、电力量化交易工程师、项目现场技术工程师、科技与数智化工程师、运维工程师",
+      "city": "深圳",
+      "announcementUrl": "https://mp.weixin.qq.com/s/iDaUiiJkVi4jHSvcqNc1LA",
+      "applyUrl": "https://mp.weixin.qq.com/s/iDaUiiJkVi4jHSvcqNc1LA",
+      "status": "待投递",
+      "openAt": "2026/12/2"
+    },
+    {
+      "id": "3260af733a9e",
+      "company": "襄阳华侨城文旅发展有限公司",
+      "updatedAt": "2026-12-07",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [
+        "超多hc"
+      ],
+      "targetCohort": "2027届",
+      "companyType": "央企",
+      "industry": "信息技术/游戏与数字内容",
+      "positions": "详见投递页",
+      "city": "襄阳",
+      "announcementUrl": "https://mp.weixin.qq.com/s/IJ-2iFcCP8nb7drKh6hLDQ",
+      "applyUrl": "https://mp.weixin.qq.com/s/IJ-2iFcCP8nb7drKh6hLDQ",
+      "status": "待投递",
+      "openAt": "2026/12/2"
+    },
+    {
+      "id": "34ed0ed7fe64",
+      "company": "浙江大洋风机有限公司",
+      "updatedAt": "2026-12-07",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [],
+      "targetCohort": "2027届",
+      "companyType": "民营",
+      "industry": "制造业/智能制造与装备",
+      "positions": "人事专员、销售内勤、大客户销售、外贸业务员",
+      "city": "台州",
+      "announcementUrl": "https://mp.weixin.qq.com/s/km_5U6FzgGuX30PMxSfA6g",
+      "applyUrl": "https://mp.weixin.qq.com/s/km_5U6FzgGuX30PMxSfA6g",
+      "status": "待投递",
+      "openAt": "2026/12/2"
+    },
+    {
+      "id": "5662ce243d9d",
+      "company": "海丰农商银行",
+      "updatedAt": "2026-12-07",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [],
+      "targetCohort": "2027届",
+      "companyType": "其他",
+      "industry": "银行与金融",
+      "positions": "综合柜员岗",
+      "city": "深汕特别合作区,汕尾,-海丰",
+      "announcementUrl": "https://mp.weixin.qq.com/s/hOWE4WoZtC6eVKAmoehH1Q",
+      "applyUrl": "https://wecruit.hotjob.cn/SU64f97e903538bc5fd6f56ab0/pb/school.html",
+      "status": "待投递",
+      "openAt": "2026/12/4"
+    },
+    {
+      "id": "e5d076443a8a",
+      "company": "东莞领航电子新材料有限公司",
+      "updatedAt": "2026-12-07",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [],
+      "targetCohort": "2027届",
+      "companyType": "民营",
+      "industry": "制造业/电子半导体",
+      "positions": "品质管理助理、研发助理、质量管理",
+      "city": "东莞",
+      "announcementUrl": "https://mp.weixin.qq.com/s/RUsat-B72S74E-4JK1X0tg",
+      "applyUrl": "https://mp.weixin.qq.com/s/RUsat-B72S74E-4JK1X0tg",
+      "status": "待投递",
+      "openAt": "2026/12/2"
+    },
     {
       "id": "bec06c213788",
       "company": "江铜国际贸易有限公司",
@@ -1680,26 +1946,6 @@
       "openAt": "2026/12/2"
     },
     {
-      "id": "87a484beda62",
-      "company": "中核运维",
-      "updatedAt": "2026-12-04",
-      "deadline": "招满为止",
-      "type": "秋招",
-      "typeTags": [
-        "秋招"
-      ],
-      "tags": [],
-      "targetCohort": "2027届",
-      "companyType": "央企",
-      "industry": "房地产与建筑",
-      "positions": "大修工程师、设备管理工程师、技术支持工程师、综合职能岗位机械、仪控、理工类、能动、材料、核工程、工商管理、审计、工程管理、工程造价",
-      "city": "嘉兴,江苏连云港,福州,南昌,浙江台州,福建漳州,辽宁葫芦岛,宁波,大连",
-      "announcementUrl": "https://mp.weixin.qq.com/s/cX3BM_gk2XuvqAxEA6BumA",
-      "applyUrl": "https://cnnc.zhiye.com/custom/campus?hideMenu=1",
-      "status": "待投递",
-      "openAt": "2026/12/2"
-    },
-    {
       "id": "6d8fcf27e1e5",
       "company": "电装中国-研发岗",
       "updatedAt": "2026-12-04",
@@ -1864,26 +2110,6 @@
       "applyUrl": "https://mp.weixin.qq.com/s/MUGxb9tqHsNewzbBbqZBHQ",
       "status": "待投递",
       "openAt": "2026/12/1"
-    },
-    {
-      "id": "c3c6fee85e7d",
-      "company": "至誉科技",
-      "updatedAt": "2026-12-04",
-      "deadline": "招满为止",
-      "type": "秋招",
-      "typeTags": [
-        "秋招"
-      ],
-      "tags": [],
-      "targetCohort": "2027届",
-      "companyType": "民营",
-      "industry": "制造业/电子半导体",
-      "positions": "固件开发工程师、测试工程师、软件开发工程师、销售工程师电子信息类、自动化、市场营销、理工类",
-      "city": "北京,上海,武汉,深圳",
-      "announcementUrl": "https://mp.weixin.qq.com/s/UEVgecELW9fqkJXnT5vMCQ",
-      "applyUrl": "https://mp.weixin.qq.com/s/UEVgecELW9fqkJXnT5vMCQ",
-      "status": "待投递",
-      "openAt": "2026/12/2"
     },
     {
       "id": "fe1827c7da29",
@@ -4468,26 +4694,6 @@
       "applyUrl": "https://www.gzwhjr.com/contact.php?UID=5",
       "status": "待投递",
       "openAt": ""
-    },
-    {
-      "id": "f5b724f6f5c7",
-      "company": "日照银行",
-      "updatedAt": "2026-12-02",
-      "deadline": "2026-12-08",
-      "type": "秋招",
-      "typeTags": [
-        "秋招"
-      ],
-      "tags": [],
-      "targetCohort": "2027届",
-      "companyType": "国企",
-      "industry": "银行与金融",
-      "positions": "博士研究生岗、管理培训生岗、管理培训生、柜员岗、业务营销岗、信息科技岗",
-      "city": "日照,山东其他",
-      "announcementUrl": "https://mp.weixin.qq.com/s/BBzJi6Og15vQbEYbSZIXxA",
-      "applyUrl": "https://rizhaobank2027.zhaopin.com/jobs/index.html",
-      "status": "待投递",
-      "openAt": "2026/12/1"
     },
     {
       "id": "ce8e295d1446",
