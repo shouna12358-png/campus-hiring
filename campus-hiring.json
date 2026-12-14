@@ -1,7 +1,419 @@
 {
-  "updatedAt": "2026-12-11T19:28:44+08:00",
-  "count": 13251,
+  "updatedAt": "2026-12-14T10:06:41+08:00",
+  "count": 13271,
   "items": [
+    {
+      "id": "6025cac5ee8c",
+      "company": "六盘水市教育局",
+      "updatedAt": "2026-12-13",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [],
+      "targetCohort": "2027届",
+      "companyType": "其他",
+      "industry": "待分类",
+      "positions": "教师",
+      "city": "六盘水",
+      "announcementUrl": "https://www.cqbys.com/campusUnion/view/id/741431/mark/0",
+      "applyUrl": "https://www.cqbys.com/campusUnion/view/id/741431/mark/0",
+      "status": "待投递",
+      "openAt": ""
+    },
+    {
+      "id": "15f553ac2575",
+      "company": "苏州亿创特智能制造有限公司",
+      "updatedAt": "2026-12-13",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [],
+      "targetCohort": "2027届",
+      "companyType": "民营",
+      "industry": "制造业/智能制造与装备",
+      "positions": "机械工程师、电气工程师、研发/技术开发工程师、营销工程师",
+      "city": "苏州",
+      "announcementUrl": "https://job.hust.edu.cn/zpinfo1/2473960.htm",
+      "applyUrl": "https://job.hust.edu.cn/zpinfo1/2473960.htm",
+      "status": "待投递",
+      "openAt": ""
+    },
+    {
+      "id": "8ab834dc9824",
+      "company": "北京极纳跃迁科技有限公司",
+      "updatedAt": "2026-12-13",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [
+        "超多hc"
+      ],
+      "targetCohort": "2027届",
+      "companyType": "民营",
+      "industry": "制造业/电子半导体",
+      "positions": "硬盘整机系统工程师、整机系统测试工程师、硬盘盘片及磁记录材料工艺工程师、硬盘磁头工艺工程师、硬盘伺服系统工程师、执行器与精密机电工程师、模拟电路研发工程师、半导体工艺工程师、磁控溅射工程师、硬盘HDI、工程师、摩擦学实验工程师、气浮轴承、硬盘HGA/HSA精密组装工程师、FDB主轴电机研发工程师、HAMR激光器研发工程师、等离激元近场光学工程师、存储材料与器件研究工程师、专利工程师、实习生、平台固件研发工程师",
+      "city": "北京",
+      "announcementUrl": "https://job.bit.edu.cn/frontpage/bit/html/recruitmentinfoForm.html?positionDetailId=61921e037cb140c8a1120edc463bec7a&",
+      "applyUrl": "https://job.bit.edu.cn/frontpage/bit/html/recruitmentinfoForm.html?positionDetailId=61921e037cb140c8a1120edc463bec7a&",
+      "status": "待投递",
+      "openAt": ""
+    },
+    {
+      "id": "3c91a8cd07af",
+      "company": "广东冠玮智能科技有限公司",
+      "updatedAt": "2026-12-13",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [],
+      "targetCohort": "2027届",
+      "companyType": "民营",
+      "industry": "制造业/智能制造与装备",
+      "positions": "机械设计工程师、电气设计工程师、规划设计工程师、销售业务员",
+      "city": "佛山",
+      "announcementUrl": "https://scc.whut.edu.cn/#/recruitmentInformation/notice/noticeDetail/3c26e967-4705-d31b-8bf7-6b8998849f58",
+      "applyUrl": "https://scc.whut.edu.cn/#/recruitmentInformation/notice/noticeDetail/3c26e967-4705-d31b-8bf7-6b8998849f58",
+      "status": "待投递",
+      "openAt": ""
+    },
+    {
+      "id": "8946a1d65b47",
+      "company": "苏州芯通微电子有限公司",
+      "updatedAt": "2026-12-13",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [
+        "超多hc"
+      ],
+      "targetCohort": "2027届",
+      "companyType": "民营",
+      "industry": "制造业/电子半导体",
+      "positions": "模拟IC设计工程师",
+      "city": "南京",
+      "announcementUrl": "http://www.job.ustc.edu.cn/Jobinformation/info.aspx?itemid=202643",
+      "applyUrl": "http://www.job.ustc.edu.cn/Jobinformation/info.aspx?itemid=202643",
+      "status": "待投递",
+      "openAt": ""
+    },
+    {
+      "id": "d141080564b8",
+      "company": "钛能化学集团股份有限公司",
+      "updatedAt": "2026-12-13",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [],
+      "targetCohort": "2027届",
+      "companyType": "民营",
+      "industry": "制造业/化工与新材料",
+      "positions": "管培生",
+      "city": "白银,嘉峪关,马鞍山,贵阳,攀枝花",
+      "announcementUrl": "https://jdjyw.jlu.edu.cn/portal/jyzp/recruit/details?id=88c23b15b9944962b3956d9759a43d46",
+      "applyUrl": "https://jdjyw.jlu.edu.cn/portal/jyzp/recruit/details?id=88c23b15b9944962b3956d9759a43d46",
+      "status": "待投递",
+      "openAt": ""
+    },
+    {
+      "id": "da627c5826ab",
+      "company": "成都市温江区菁才中学校",
+      "updatedAt": "2026-12-13",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [],
+      "targetCohort": "2027届",
+      "companyType": "事业单位",
+      "industry": "教育",
+      "positions": "详见投递页",
+      "city": "成都",
+      "announcementUrl": "https://www.cqbys.com/campusUnion/view/id/741424/mark/0",
+      "applyUrl": "https://www.cqbys.com/campusUnion/view/id/741424/mark/0",
+      "status": "待投递",
+      "openAt": ""
+    },
+    {
+      "id": "ba071be61f0b",
+      "company": "广东普赛达材料科技股份有限公司",
+      "updatedAt": "2026-12-13",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [],
+      "targetCohort": "2027届",
+      "companyType": "民营",
+      "industry": "制造业/化工与新材料",
+      "positions": "技术工程师、测试工程师、外贸业务员、开发工程师、分析工程师",
+      "city": "东莞",
+      "announcementUrl": "http://www.job.ustc.edu.cn/Jobinformation/info.aspx?itemid=20583",
+      "applyUrl": "http://www.job.ustc.edu.cn/Jobinformation/info.aspx?itemid=20583",
+      "status": "待投递",
+      "openAt": ""
+    },
+    {
+      "id": "e38f2467d945",
+      "company": "辽宁华远电力勘察设计有限公司",
+      "updatedAt": "2026-12-13",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [],
+      "targetCohort": "2027届",
+      "companyType": "民营",
+      "industry": "制造业/化工与新材料",
+      "positions": "设计员、造价员",
+      "city": "营口,沈阳",
+      "announcementUrl": "https://neau.bysjy.com.cn/detail/online?id=3647275&menu_id=14053",
+      "applyUrl": "https://neau.bysjy.com.cn/detail/online?id=3647275&menu_id=14053",
+      "status": "待投递",
+      "openAt": ""
+    },
+    {
+      "id": "641262f62141",
+      "company": "安徽起源计划科技有限公司",
+      "updatedAt": "2026-12-13",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [
+        "超多hc"
+      ],
+      "targetCohort": "2027届",
+      "companyType": "民营",
+      "industry": "信息技术/游戏与数字内容",
+      "positions": "AI漫剧制作专员、AI课程助教、原画设计师、剪辑师、漫剧编剧等",
+      "city": "合肥",
+      "announcementUrl": "http://www.job.ustc.edu.cn/Recruitment/info.aspx?itemid=70024",
+      "applyUrl": "http://www.job.ustc.edu.cn/Recruitment/info.aspx?itemid=70024",
+      "status": "待投递",
+      "openAt": ""
+    },
+    {
+      "id": "22b1022ecfe0",
+      "company": "南京恒电电子有限公司",
+      "updatedAt": "2026-12-13",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [],
+      "targetCohort": "2027届",
+      "companyType": "民营",
+      "industry": "制造业/电子半导体",
+      "positions": "FPGA工程师、微波工程师",
+      "city": "南京",
+      "announcementUrl": "http://www.job.ustc.edu.cn/Jobinformation/info.aspx?itemid=19797",
+      "applyUrl": "http://www.job.ustc.edu.cn/Jobinformation/info.aspx?itemid=19797",
+      "status": "待投递",
+      "openAt": ""
+    },
+    {
+      "id": "b4217921af6c",
+      "company": "江苏智库智能科技有限公司",
+      "updatedAt": "2026-12-13",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [],
+      "targetCohort": "2027届",
+      "companyType": "民营",
+      "industry": "制造业/智能制造与装备",
+      "positions": "解决方案工程师、项目经理、销售工程师、算法工程师、产品经理、机械工程师、嵌入式开发工程师、后端开发工程师、测试工程师、电气工程师、供应链工程师",
+      "city": "苏州,南京,国外",
+      "announcementUrl": "https://aust.ahbys.com/job2.html?jid=84654&cid=28309",
+      "applyUrl": "https://aust.ahbys.com/job2.html?jid=84654&cid=28309",
+      "status": "待投递",
+      "openAt": ""
+    },
+    {
+      "id": "aec4208c90e9",
+      "company": "安徽瑞合大数据科技有限公司",
+      "updatedAt": "2026-12-13",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [
+        "超多hc"
+      ],
+      "targetCohort": "2027届",
+      "companyType": "民营",
+      "industry": "房地产与建筑",
+      "positions": "电气设计助理、暖通设计助理、弱电设计助理、电气运维、暖通运维、消防运维、弱电运维、造价员、资料员、采购专员、销售管培生",
+      "city": "芜湖",
+      "announcementUrl": "https://aust.ahbys.com/job2.html?jid=83016&cid=412302",
+      "applyUrl": "https://aust.ahbys.com/job2.html?jid=83016&cid=412302",
+      "status": "待投递",
+      "openAt": ""
+    },
+    {
+      "id": "661dfb699506",
+      "company": "北京世纪宏图文化传播有限公司",
+      "updatedAt": "2026-12-13",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [],
+      "targetCohort": "2027届",
+      "companyType": "民营",
+      "industry": "信息技术/游戏与数字内容",
+      "positions": "图书校对编辑、理工教材编辑",
+      "city": "北京",
+      "announcementUrl": "https://job.bit.edu.cn/frontpage/bit/html/recruitmentinfoForm.html?positionDetailId=8eed8a990645499ca7f44c1b8c926022&",
+      "applyUrl": "https://job.bit.edu.cn/frontpage/bit/html/recruitmentinfoForm.html?positionDetailId=8eed8a990645499ca7f44c1b8c926022&",
+      "status": "待投递",
+      "openAt": ""
+    },
+    {
+      "id": "ed1a26ea3b36",
+      "company": "上海集成电路装备材料产业创新中心有限公司",
+      "updatedAt": "2026-12-13",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [],
+      "targetCohort": "2027届",
+      "companyType": "合资",
+      "industry": "制造业/电子半导体",
+      "positions": "工艺集成工程师、工艺工程师",
+      "city": "上海",
+      "announcementUrl": "http://www.job.ustc.edu.cn/Jobinformation/info.aspx?itemid=123971",
+      "applyUrl": "http://www.job.ustc.edu.cn/Jobinformation/info.aspx?itemid=123971",
+      "status": "待投递",
+      "openAt": ""
+    },
+    {
+      "id": "10ef0a3f4821",
+      "company": "住富电梯科技有限公司",
+      "updatedAt": "2026-12-13",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [
+        "超多hc"
+      ],
+      "targetCohort": "2027届",
+      "companyType": "民营",
+      "industry": "制造业/智能制造与装备",
+      "positions": "电气工程师、机械工程师",
+      "city": "佛山",
+      "announcementUrl": "https://scc.whut.edu.cn/#/recruitmentInformation/notice/noticeDetail/ea956458-5329-b40b-1190-bfaf38dae084",
+      "applyUrl": "https://scc.whut.edu.cn/#/recruitmentInformation/notice/noticeDetail/ea956458-5329-b40b-1190-bfaf38dae084",
+      "status": "待投递",
+      "openAt": ""
+    },
+    {
+      "id": "535b5d6369a9",
+      "company": "北京市鸿凯杰机电设备有限公司",
+      "updatedAt": "2026-12-13",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [
+        "超多hc"
+      ],
+      "targetCohort": "2027届",
+      "companyType": "民营",
+      "industry": "制造业/智能制造与装备",
+      "positions": "电气助理、工程师、土建预算员、土建助理、商务专员、大学生实习生",
+      "city": "北京",
+      "announcementUrl": "https://neau.bysjy.com.cn/detail/online?id=3647523&menu_id=14053",
+      "applyUrl": "https://neau.bysjy.com.cn/detail/online?id=3647523&menu_id=14053",
+      "status": "待投递",
+      "openAt": ""
+    },
+    {
+      "id": "6ffce8296c65",
+      "company": "营口风光新材料股份有限公司",
+      "updatedAt": "2026-12-13",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [],
+      "targetCohort": "2027届",
+      "companyType": "民营",
+      "industry": "制造业/化工与新材料",
+      "positions": "详见投递页",
+      "city": "营口,榆林,上海,大连",
+      "announcementUrl": "https://jiuye.uestc.edu.cn/career/recruitment/online/g5tqdp7spog2?timeType=ALL&page=5&pageSize=10",
+      "applyUrl": "https://jiuye.uestc.edu.cn/career/recruitment/online/g5tqdp7spog2?timeType=ALL&page=5&pageSize=10",
+      "status": "待投递",
+      "openAt": ""
+    },
+    {
+      "id": "71ed3089869e",
+      "company": "广东远华新材料股份有限公司",
+      "updatedAt": "2026-12-13",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [],
+      "targetCohort": "2027届",
+      "companyType": "民营",
+      "industry": "制造业/智能制造与装备",
+      "positions": "多媒体品宣员、IT工程经理、管培生",
+      "city": "佛山",
+      "announcementUrl": "https://scc.whut.edu.cn/#/recruitmentInformation/notice/noticeDetail/84052321-bf2a-f8e0-9c81-efdb9d00959b",
+      "applyUrl": "https://scc.whut.edu.cn/#/recruitmentInformation/notice/noticeDetail/84052321-bf2a-f8e0-9c81-efdb9d00959b",
+      "status": "待投递",
+      "openAt": ""
+    },
+    {
+      "id": "439ef9d43d74",
+      "company": "力特半导体（无锡）有限公司",
+      "updatedAt": "2026-12-13",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [],
+      "targetCohort": "2027届",
+      "companyType": "民营",
+      "industry": "制造业/电子半导体",
+      "positions": "EHS工程师、IE工程师、测试工程师、厂务工程师、工艺工程师、设备工程师、生产主管、外包产品工程师、质量工程师",
+      "city": "无锡",
+      "announcementUrl": "https://aust.ahbys.com/job2.html?jid=86524&cid=167709",
+      "applyUrl": "https://aust.ahbys.com/job2.html?jid=86524&cid=167709",
+      "status": "待投递",
+      "openAt": ""
+    },
     {
       "id": "826f4d216e71",
       "company": "JoinQuant聚宽",
