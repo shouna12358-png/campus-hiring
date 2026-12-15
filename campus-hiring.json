@@ -1,7 +1,295 @@
 {
-  "updatedAt": "2026-12-14T20:01:26+08:00",
-  "count": 13312,
+  "updatedAt": "2026-12-15T21:31:59+08:00",
+  "count": 13326,
   "items": [
+    {
+      "id": "143b20b5f88f",
+      "company": "万兴科技-热招岗位",
+      "updatedAt": "2026-12-15",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [],
+      "targetCohort": "2027届",
+      "companyType": "民营",
+      "industry": "信息技术/互联网与人工智能",
+      "positions": "广告投放专员、社媒运营专员、数字创意设计师",
+      "city": "长沙,深圳",
+      "announcementUrl": "https://mp.weixin.qq.com/s/Jor0Z7qeuLjJbvv9llGqGw",
+      "applyUrl": "https://wondersharecampus.zhiye.com/jobs?activityGuid=f4847598-b1aa-4495-850a-90361028f6fb",
+      "status": "待投递",
+      "openAt": "2026/12/14"
+    },
+    {
+      "id": "ea60eeb6391b",
+      "company": "深中南山创新学校",
+      "updatedAt": "2026-12-15",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [],
+      "targetCohort": "2027届",
+      "companyType": "事业单位",
+      "industry": "教育",
+      "positions": "各学科教师岗位、具体见投递方式链接",
+      "city": "深圳",
+      "announcementUrl": "https://mp.weixin.qq.com/s/aSKaFJfw_38Hk1RJF7XgNQ",
+      "applyUrl": "https://www.qgsydw.com/xxywzlzt/bmzt/2567",
+      "status": "待投递",
+      "openAt": "2026/12/13"
+    },
+    {
+      "id": "3c0d749516c8",
+      "company": "中证信息技术服务有限责任公司",
+      "updatedAt": "2026-12-15",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [],
+      "targetCohort": "2027届",
+      "companyType": "国企",
+      "industry": "信息技术/互联网与人工智能",
+      "positions": "基础设施建设运维岗、应用运维岗、信息安全岗、业务需求分析岗、算法工程师、技术开发岗、标准化工作岗",
+      "city": "北京",
+      "announcementUrl": "https://mp.weixin.qq.com/s/Y50xxsP6r_VufEVZ1j2-1g",
+      "applyUrl": "https://cstech.zhaopin.com/campus/index.html",
+      "status": "待投递",
+      "openAt": "2026/12/13"
+    },
+    {
+      "id": "ce581d005643",
+      "company": "北京丽泽国际学校",
+      "updatedAt": "2026-12-15",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [],
+      "targetCohort": "2027届",
+      "companyType": "民营",
+      "industry": "教育",
+      "positions": "各学科教师岗位、具体见投递方式链接",
+      "city": "北京",
+      "announcementUrl": "https://mp.weixin.qq.com/s/GMKx-Ov6B04_VbAF4jQL_A",
+      "applyUrl": "https://mp.weixin.qq.com/s/GMKx-Ov6B04_VbAF4jQL_A",
+      "status": "待投递",
+      "openAt": "2026/12/12"
+    },
+    {
+      "id": "02afeff2ce2d",
+      "company": "深圳市南山区公办中小学",
+      "updatedAt": "2026-12-15",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [],
+      "targetCohort": "2027届",
+      "companyType": "事业单位",
+      "industry": "教育",
+      "positions": "各学科教师岗位、具体见投递方式链接",
+      "city": "深圳",
+      "announcementUrl": "https://www.qgsydw.com/qgsydw/recruit/insrecruit/20261214/231194.html",
+      "applyUrl": "https://www.qgsydw.com/qgsydw/recruit/insrecruit/20261214/231194.html",
+      "status": "待投递",
+      "openAt": ""
+    },
+    {
+      "id": "0e0e7632c4f0",
+      "company": "深圳福田深通村镇银行",
+      "updatedAt": "2026-12-15",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [],
+      "targetCohort": "2027届",
+      "companyType": "其他",
+      "industry": "银行与金融",
+      "positions": "客户经理助理岗、前台经理岗",
+      "city": "深圳",
+      "announcementUrl": "https://mp.weixin.qq.com/s/41IrSsS1OcLXyzaVFRBytw",
+      "applyUrl": "https://wecruit.hotjob.cn/SU601ce262bef57c66a91d41fa/pb/social.html",
+      "status": "待投递",
+      "openAt": "2026/12/11"
+    },
+    {
+      "id": "71d7bfedf35a",
+      "company": "尚佰环球",
+      "updatedAt": "2026-12-15",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [
+        "超多hc"
+      ],
+      "targetCohort": "2027届",
+      "companyType": "民营",
+      "industry": "待分类",
+      "positions": "27届雏鹰管培生：商科、工科、传媒与广告、小语种均可投递。",
+      "city": "无锡,深圳,上海",
+      "announcementUrl": "https://mp.weixin.qq.com/s/C9wqml-ce1LIv45aB-HNAw",
+      "applyUrl": "https://shinebed1.zhiye.com/campus/detail?jobAdId=94e62bbf-153d-4e8f-8875-ba65bab922b2",
+      "status": "待投递",
+      "openAt": "2026/12/11"
+    },
+    {
+      "id": "4e9bc52d2909",
+      "company": "南山二外（集团）同泽学校",
+      "updatedAt": "2026-12-15",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [
+        "超多hc"
+      ],
+      "targetCohort": "2027届",
+      "companyType": "事业单位",
+      "industry": "教育",
+      "positions": "各学科教师岗位、具体见投递方式链接",
+      "city": "深圳",
+      "announcementUrl": "https://mp.weixin.qq.com/s/vSPLEDC7_SU5siq3imGEfA",
+      "applyUrl": "https://mp.weixin.qq.com/s/vSPLEDC7_SU5siq3imGEfA",
+      "status": "待投递",
+      "openAt": "2026/12/13"
+    },
+    {
+      "id": "20c1987531fc",
+      "company": "灏米科技-新增岗位",
+      "updatedAt": "2026-12-15",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [],
+      "targetCohort": "2027届",
+      "companyType": "民营",
+      "industry": "信息技术/互联网与人工智能",
+      "positions": "人力AI应用管培生、薪酬绩效管培生、计划管培生、战略管培生",
+      "city": "深圳,宁波,佛山,长沙",
+      "announcementUrl": "https://mp.weixin.qq.com/s/uS9TryqYzCM3Nn56B8j8lQ",
+      "applyUrl": "https://s.xinrenxinshi.com/recruitGate/list#/ey=0ebdb00489497d6e8f15cda6cc39564486c865",
+      "status": "待投递",
+      "openAt": "2026/12/14"
+    },
+    {
+      "id": "bd6a05aeef73",
+      "company": "长光辰芯",
+      "updatedAt": "2026-12-15",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [
+        "超多hc"
+      ],
+      "targetCohort": "2027届",
+      "companyType": "民营",
+      "industry": "制造业/电子半导体",
+      "positions": "模拟电路设计工程师、FPGA工程师、硬件工程师、像素设计工程师、像素测试工程师、数字验证工程师、数字前端工程师、应用研发工程师、技术市场工程师、模拟版图工程师、封装设计工程师、图像算法工程师、结构设计工程师、系统验证工程师、可靠性测试工程师、晶圆测试工程师、芯片测试工程师、影像测试工程师、产品研发经理",
+      "city": "长春,杭州,大连,深圳",
+      "announcementUrl": "https://mp.weixin.qq.com/s/59gTjOb23Kh2NHLY4QKpJQ",
+      "applyUrl": "https://mp.weixin.qq.com/s/59gTjOb23Kh2NHLY4QKpJQ",
+      "status": "待投递",
+      "openAt": "2026/12/14"
+    },
+    {
+      "id": "64364f40bfcc",
+      "company": "上海黄金交易所及下属子公司",
+      "updatedAt": "2026-12-15",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [],
+      "targetCohort": "2027届",
+      "companyType": "国企",
+      "industry": "银行与金融",
+      "positions": "详见投递页",
+      "city": "上海",
+      "announcementUrl": "https://www.sge.com.cn/gyjjs/rczp/10007706?sessionid=",
+      "applyUrl": "https://www.sge.com.cn/gyjjs/rczp/10007706?sessionid=",
+      "status": "待投递",
+      "openAt": ""
+    },
+    {
+      "id": "d0f4f90f3a25",
+      "company": "河南投资集团",
+      "updatedAt": "2026-12-15",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [],
+      "targetCohort": "2027届",
+      "companyType": "国企",
+      "industry": "待分类",
+      "positions": "详见投递页",
+      "city": "全国",
+      "announcementUrl": "https://mp.weixin.qq.com/s/YiW8OJhGu-kGivSKVvj30w",
+      "applyUrl": "https://hnic.hotjob.cn/SU668678961eb8056fdea8565e/pb/school.html",
+      "status": "待投递",
+      "openAt": "2026/12/14"
+    },
+    {
+      "id": "546c71226e01",
+      "company": "上海票据交易所",
+      "updatedAt": "2026-12-15",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [
+        "超多hc"
+      ],
+      "targetCohort": "2027届",
+      "companyType": "国企",
+      "industry": "银行与金融",
+      "positions": "详见投递页",
+      "city": "上海",
+      "announcementUrl": "https://mp.weixin.qq.com/s/IGpZej3BglJRVLe9NbYCfw",
+      "applyUrl": "https://wecruit.hotjob.cn/SU690c6448ba375d797cf9ec14/pb/school.html",
+      "status": "待投递",
+      "openAt": "2026/12/14"
+    },
+    {
+      "id": "b087bdf721ac",
+      "company": "温州港集团",
+      "updatedAt": "2026-12-15",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [],
+      "targetCohort": "2027届",
+      "companyType": "国企",
+      "industry": "高端制造与航空航天",
+      "positions": "船舶策划、资产管理、技术维修、行政管理、三副、三管轮",
+      "city": "温州",
+      "announcementUrl": "https://mp.weixin.qq.com/s/-twLDLLB4jLJP_lR8KJHRQ",
+      "applyUrl": "https://www.iguopin.com/company/jobs?id=10685391492317669",
+      "status": "待投递",
+      "openAt": "2026/12/14"
+    },
     {
       "id": "6025cac5ee8c",
       "company": "六盘水市教育局",
