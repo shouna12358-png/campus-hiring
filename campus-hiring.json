@@ -1,7 +1,213 @@
 {
-  "updatedAt": "2026-12-15T21:33:58+08:00",
-  "count": 13328,
+  "updatedAt": "2026-12-17T20:39:05+08:00",
+  "count": 13338,
   "items": [
+    {
+      "id": "1de41333e28d",
+      "company": "兰州顶津食品有限公司",
+      "updatedAt": "2026-12-17",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [],
+      "targetCohort": "2027届",
+      "companyType": "民营",
+      "industry": "品牌与消费",
+      "positions": "设备技术员、人事、发展专员",
+      "city": "兰州",
+      "announcementUrl": "https://mp.weixin.qq.com/s/yyZN1JWvpN1VVfio4MgHKw",
+      "applyUrl": "https://job.ncss.cn/student/m/jobs/b6a23dd5c80d4e70b0344a628eba4a4d/corp.html",
+      "status": "待投递",
+      "openAt": "2026/12/15"
+    },
+    {
+      "id": "65552c94b88f",
+      "company": "中交海峰新能源科技（汕尾）有限公司",
+      "updatedAt": "2026-12-17",
+      "deadline": "2027-03-31",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [
+        "超多hc"
+      ],
+      "targetCohort": "2027届",
+      "companyType": "国企",
+      "industry": "制造业/化工与新材料",
+      "positions": "详见投递页",
+      "city": "汕尾",
+      "announcementUrl": "https://mp.weixin.qq.com/s/hI_9dt60QBp2j-yCucpe0Q",
+      "applyUrl": "https://mp.weixin.qq.com/s/hI_9dt60QBp2j-yCucpe0Q",
+      "status": "待投递",
+      "openAt": "2026/12/14"
+    },
+    {
+      "id": "eb636c784782",
+      "company": "中国航空工业集团公司规划设计研究院",
+      "updatedAt": "2026-12-17",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [],
+      "targetCohort": "2027届",
+      "companyType": "央企",
+      "industry": "房地产与建筑",
+      "positions": "工艺设计、建筑设计、建筑结构设计、建筑电气设计、建筑弱电智能化设计、热能动力设计、工程造价、工程管理、机场通导、机场场道岩土、安全卫生设计",
+      "city": "北京",
+      "announcementUrl": "https://www.cqbys.com/campusUnion/view/id/741468/mark/0",
+      "applyUrl": "https://www.cqbys.com/campusUnion/view/id/741468/mark/0",
+      "status": "待投递",
+      "openAt": ""
+    },
+    {
+      "id": "680af43ea599",
+      "company": "航空工业航宇救生装备有限公司",
+      "updatedAt": "2026-12-17",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [],
+      "targetCohort": "2027届",
+      "companyType": "央企",
+      "industry": "高端制造与航空航天",
+      "positions": "研发工程师、技术工程师、法务",
+      "city": "襄阳,武汉",
+      "announcementUrl": "https://www.cqbys.com/campusUnion/view/id/741471/mark/0",
+      "applyUrl": "https://www.cqbys.com/campusUnion/view/id/741471/mark/0",
+      "status": "待投递",
+      "openAt": ""
+    },
+    {
+      "id": "d808ed6bea02",
+      "company": "上海泓湖私募基金管理有限公司",
+      "updatedAt": "2026-12-17",
+      "deadline": "招满为止",
+      "type": "实习",
+      "typeTags": [
+        "实习"
+      ],
+      "tags": [
+        "超多hc"
+      ],
+      "targetCohort": "2027届",
+      "companyType": "民营",
+      "industry": "银行与金融",
+      "positions": "量化研究实习生",
+      "city": "上海",
+      "announcementUrl": "https://mp.weixin.qq.com/s/6ZkCAoKnLEQNKQfCosv2-w",
+      "applyUrl": "https://mp.weixin.qq.com/s/6ZkCAoKnLEQNKQfCosv2-w",
+      "status": "待投递",
+      "openAt": "2026/12/15"
+    },
+    {
+      "id": "ba2f80770b8c",
+      "company": "河南生物产业集团有限公司",
+      "updatedAt": "2026-12-17",
+      "deadline": "2026-12-28",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [],
+      "targetCohort": "2026届,2027届",
+      "companyType": "国企",
+      "industry": "医药与医疗",
+      "positions": "详见投递页",
+      "city": "鹤壁",
+      "announcementUrl": "https://mp.weixin.qq.com/s/me0-6dFmfmFo8mVdouCrCw",
+      "applyUrl": "https://hnic.hotjob.cn/SU668678961eb8056fdea8565e/pb/school.html?orgCode=0101928107034107035",
+      "status": "待投递",
+      "openAt": "2026/12/14"
+    },
+    {
+      "id": "95b5e0ac0441",
+      "company": "山东省水利勘测设计院",
+      "updatedAt": "2026-12-17",
+      "deadline": "2026-12-25",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [],
+      "targetCohort": "2025届,2026届,2027届",
+      "companyType": "国企",
+      "industry": "房地产与建筑",
+      "positions": "专业技术岗",
+      "city": "济南",
+      "announcementUrl": "http://gzw.shandong.gov.cn/articles/ch00223/202612/2dd8718a-49af-4a56-b58b-02577e598444.html",
+      "applyUrl": "http://gzw.shandong.gov.cn/articles/ch00223/202612/2dd8718a-49af-4a56-b58b-02577e598444.html",
+      "status": "待投递",
+      "openAt": ""
+    },
+    {
+      "id": "67ac5598e518",
+      "company": "辽宁陆海联能供应链有限公司",
+      "updatedAt": "2026-12-17",
+      "deadline": "2026-12-18",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [],
+      "targetCohort": "2027届",
+      "companyType": "国企",
+      "industry": "物流与供应链",
+      "positions": "招标采购专员、物流管理专员、仓储专员、质量控制专员、销售专员、物流管理与工程类、交通运输类、管理科学与工程类、工商管理类、经济与贸易类、煤炭类、水利类、土木类、化学、化工、煤炭工程",
+      "city": "沈阳",
+      "announcementUrl": "https://gzw.shenyang.gov.cn/rcdwjszl/202612/t20261214_5132867.html",
+      "applyUrl": "https://gzw.shenyang.gov.cn/rcdwjszl/202612/t20261214_5132867.html",
+      "status": "待投递",
+      "openAt": ""
+    },
+    {
+      "id": "73fbcd83957e",
+      "company": "潍坊绿霸化工有限公司",
+      "updatedAt": "2026-12-17",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [
+        "超多hc"
+      ],
+      "targetCohort": "2027届",
+      "companyType": "民营",
+      "industry": "制造业/化工与新材料",
+      "positions": "仪表电气人员、化工工艺人员、化工类、研究生",
+      "city": "潍坊",
+      "announcementUrl": "https://mp.weixin.qq.com/s/vEG05WghCnuzwi6kk6KlwA",
+      "applyUrl": "https://mp.weixin.qq.com/s/vEG05WghCnuzwi6kk6KlwA",
+      "status": "待投递",
+      "openAt": "2026/12/12"
+    },
+    {
+      "id": "a6fafe79cdfb",
+      "company": "天津经济技术开发区管理委员会",
+      "updatedAt": "2026-12-17",
+      "deadline": "2026-12-28",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [],
+      "targetCohort": "2027届",
+      "companyType": "其他",
+      "industry": "待分类",
+      "positions": "详见投递页",
+      "city": "天津",
+      "announcementUrl": "https://hrss.tj.gov.cn/jsdw/rsksw/tzgg4/202612/t20261213_7686638.html",
+      "applyUrl": "http://tianjin.cptae.com:8129/tip/stdlogin.do?method=fwdLoginPage",
+      "status": "待投递",
+      "openAt": ""
+    },
     {
       "id": "143b20b5f88f",
       "company": "万兴科技-热招岗位",
