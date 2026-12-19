@@ -1,7 +1,195 @@
 {
-  "updatedAt": "2026-12-17T20:41:43+08:00",
-  "count": 13369,
+  "updatedAt": "2026-12-19T11:18:53+08:00",
+  "count": 13378,
   "items": [
+    {
+      "id": "808d3e12c47b",
+      "company": "奕斯伟",
+      "updatedAt": "2026-12-18",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [
+        "行业独角兽"
+      ],
+      "targetCohort": "2027届",
+      "companyType": "民营",
+      "industry": "制造业/电子半导体",
+      "positions": "设备工艺、工艺研发、生产管理、智能制造、厂建动力",
+      "city": "北京,武汉",
+      "announcementUrl": "https://mp.weixin.qq.com/s/WgjJ7LgLM9qAJ_cieaA1qA",
+      "applyUrl": "https://eswin-si.zhiye.com",
+      "status": "待投递",
+      "openAt": "2026/12/16"
+    },
+    {
+      "id": "b375512b36a9",
+      "company": "广州凡岛网络科技有限公司",
+      "updatedAt": "2026-12-18",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [],
+      "targetCohort": "2027届",
+      "companyType": "民营",
+      "industry": "品牌与消费",
+      "positions": "商务经理",
+      "city": "广州",
+      "announcementUrl": "https://mp.weixin.qq.com/s/Jf47FHuiveLIlA9pS6OlRg",
+      "applyUrl": "https://mp.weixin.qq.com/s/Jf47FHuiveLIlA9pS6OlRg",
+      "status": "待投递",
+      "openAt": "2026/12/15"
+    },
+    {
+      "id": "d7e84995f99a",
+      "company": "南通青禾公共服务有限公司",
+      "updatedAt": "2026-12-18",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [
+        "超多hc"
+      ],
+      "targetCohort": "2027届",
+      "companyType": "民营",
+      "industry": "待分类",
+      "positions": "详见投递页",
+      "city": "南通",
+      "announcementUrl": "https://mp.weixin.qq.com/s/H32BEs3UQ0EcvFyQ2SFJGQ",
+      "applyUrl": "https://mp.weixin.qq.com/s/H32BEs3UQ0EcvFyQ2SFJGQ",
+      "status": "待投递",
+      "openAt": "2026/12/16"
+    },
+    {
+      "id": "2bdbd8c34f6b",
+      "company": "颂内Songmet",
+      "updatedAt": "2026-12-18",
+      "deadline": "招满为止",
+      "type": "实习",
+      "typeTags": [
+        "实习"
+      ],
+      "tags": [],
+      "targetCohort": "2027届,2028届",
+      "companyType": "民营",
+      "industry": "品牌与消费",
+      "positions": "电商运营、实习生、平面设计实习生",
+      "city": "贵州,贵阳",
+      "announcementUrl": "https://www.xiaohongshu.com/discovery/item/6b20e75a000000000e003606?source=webshare&xhsshare=pc_web&xsec_token=ABCsqsEHzY97xp1twngenE0Kb0gwVTNS6SWRAp8n2DgZw=&xsec_source=pc_share",
+      "applyUrl": "https://www.xiaohongshu.com/discovery/item/6b20e75a000000000e003606?source=webshare&xhsshare=pc_web&xsec_token=ABCsqsEHzY97xp1twngenE0Kb0gwVTNS6SWRAp8n2DgZw=&xsec_source=pc_share",
+      "status": "待投递",
+      "openAt": ""
+    },
+    {
+      "id": "6070cd8b95f8",
+      "company": "中欧基金管理有限公司",
+      "updatedAt": "2026-12-18",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [],
+      "targetCohort": "2027届",
+      "companyType": "外企",
+      "industry": "银行与金融",
+      "positions": "权益研究超级实习生",
+      "city": "上海",
+      "announcementUrl": "https://zofund.zhiye.com/internxq?jobId=621174424",
+      "applyUrl": "https://zofund.zhiye.com/internxq?jobId=621174424",
+      "status": "待投递",
+      "openAt": ""
+    },
+    {
+      "id": "7c120755edea",
+      "company": "联合赤道",
+      "updatedAt": "2026-12-18",
+      "deadline": "招满为止",
+      "type": "实习",
+      "typeTags": [
+        "实习"
+      ],
+      "tags": [
+        "超多hc"
+      ],
+      "targetCohort": "2027届,2028届",
+      "companyType": "民营",
+      "industry": "银行与金融",
+      "positions": "详见投递页",
+      "city": "太原,上海",
+      "announcementUrl": "https://mp.weixin.qq.com/s/nA7UPdpXxvr6A_Ts05EzXA",
+      "applyUrl": "https://mp.weixin.qq.com/s/nA7UPdpXxvr6A_Ts05EzXA",
+      "status": "待投递",
+      "openAt": ""
+    },
+    {
+      "id": "aa24892e4b9b",
+      "company": "广发证券股份有限公司",
+      "updatedAt": "2026-12-18",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [],
+      "targetCohort": "2027届",
+      "companyType": "民营",
+      "industry": "银行与金融",
+      "positions": "C++开发工程师、JAVA开发工程师、Golang开发工程师、终端、开发工程师、AgentInfra工程师、测试开发工程师、智能运维、工程师、大数据开发工程师",
+      "city": "广州,深圳",
+      "announcementUrl": "https://job.hust.edu.cn/zpinfo1/2411641.htm",
+      "applyUrl": "https://job.hust.edu.cn/zpinfo1/2411641.htm",
+      "status": "待投递",
+      "openAt": ""
+    },
+    {
+      "id": "6f01b4bcc798",
+      "company": "熊猫布布",
+      "updatedAt": "2026-12-18",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [
+        "超多hc"
+      ],
+      "targetCohort": "2027届",
+      "companyType": "民营",
+      "industry": "品牌与消费",
+      "positions": "产品管培生、产品营销管培生、营销管培生、渠道管培生、电商运营、管培生、小红书内容营销管培生",
+      "city": "广州",
+      "announcementUrl": "https://www.xiaohongshu.com/explore/6b220235000000000d00643a?xsec_token=CBWcXDlmJ2BvCECAZI2JrBzxXZtmrdyLm1AwPXjjtXf0E=&xsec_source=app_share",
+      "applyUrl": "https://www.xiaohongshu.com/explore/6b220235000000000d00643a?xsec_token=CBWcXDlmJ2BvCECAZI2JrBzxXZtmrdyLm1AwPXjjtXf0E=&xsec_source=app_share",
+      "status": "待投递",
+      "openAt": ""
+    },
+    {
+      "id": "d604be475b72",
+      "company": "福建漳龙集团有限公司",
+      "updatedAt": "2026-12-18",
+      "deadline": "2026-12-21",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [],
+      "targetCohort": "2025届,2026届",
+      "companyType": "国企",
+      "industry": "待分类",
+      "positions": "详见投递页",
+      "city": "香港",
+      "announcementUrl": "https://www.zzrcrs.com/portal/exam/examArticle2/614133485464064000",
+      "applyUrl": "https://www.zzrcrs.com/portal/exam/examInfo/614133092734603264",
+      "status": "待投递",
+      "openAt": ""
+    },
     {
       "id": "1de41333e28d",
       "company": "兰州顶津食品有限公司",
