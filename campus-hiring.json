@@ -1,7 +1,233 @@
 {
-  "updatedAt": "2026-12-21T20:55:58+08:00",
-  "count": 13457,
+  "updatedAt": "2026-12-23T10:35:30+08:00",
+  "count": 13478,
   "items": [
+    {
+      "id": "9b6af22103d6",
+      "company": "中科创芯",
+      "updatedAt": "2026-12-22",
+      "deadline": "招满为止",
+      "type": "春招",
+      "typeTags": [
+        "春招"
+      ],
+      "tags": [
+        "超多hc"
+      ],
+      "targetCohort": "2027届",
+      "companyType": "民营",
+      "industry": "制造业/电子半导体",
+      "positions": "机械工程师、电气工程师、软件工程师、视觉算法工程师、硬件工程师、工艺工程师、制造工程师、质量工程师",
+      "city": "合肥,蚌埠",
+      "announcementUrl": "https://mp.weixin.qq.com/s/gdiiXVl9Wl8smfE3ZMcbtw",
+      "applyUrl": "https://mp.weixin.qq.com/s/gdiiXVl9Wl8smfE3ZMcbtw",
+      "status": "待投递",
+      "openAt": "2026/12/21"
+    },
+    {
+      "id": "a2e11624ab32",
+      "company": "羊城晚报",
+      "updatedAt": "2026-12-22",
+      "deadline": "招满为止",
+      "type": "春招",
+      "typeTags": [
+        "春招"
+      ],
+      "tags": [],
+      "targetCohort": "2027届",
+      "companyType": "事业单位",
+      "industry": "信息技术/游戏与数字内容",
+      "positions": "全媒体采编、新媒体编辑、摄影摄像记者、评论员、全媒体专员、营销专员、战略研究专员",
+      "city": "广州,北京,上海,东莞",
+      "announcementUrl": "https://mp.weixin.qq.com/s/SDE62P9gwUO8r9ZVFmKMNg",
+      "applyUrl": "https://job.ycwb.com.cn/ycwb/jobPositionList",
+      "status": "待投递",
+      "openAt": "2026/12/21"
+    },
+    {
+      "id": "1ebc26d021a8",
+      "company": "华大智造",
+      "updatedAt": "2026-12-22",
+      "deadline": "招满为止",
+      "type": "春招",
+      "typeTags": [
+        "春招"
+      ],
+      "tags": [],
+      "targetCohort": "2027届",
+      "companyType": "民营",
+      "industry": "制造业/电子半导体",
+      "positions": "详见投递页",
+      "city": "全国",
+      "announcementUrl": "https://mp.weixin.qq.com/s/g10zBPwsObq7D14guetpdA",
+      "applyUrl": "https://genomics.zhiye.com/campus/jobs",
+      "status": "待投递",
+      "openAt": "2026/12/21"
+    },
+    {
+      "id": "eb16bffc7490",
+      "company": "新东方",
+      "updatedAt": "2026-12-22",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [],
+      "targetCohort": "2027届",
+      "companyType": "民营",
+      "industry": "教育",
+      "positions": "教师岗、培训生岗、实习生岗",
+      "city": "南京,镇江,泰州,南通,淮安,徐州,盐城,常州,扬州,宿迁,连云港,北京,厦门,泉州,漳州,成都,广州,苏州",
+      "announcementUrl": "https://mp.weixin.qq.com/s/2C0JdjHAA8Xa--TADZdUVA",
+      "applyUrl": "https://zhaopin.xdf.cn/campus/jobs",
+      "status": "待投递",
+      "openAt": "2026/12/21"
+    },
+    {
+      "id": "b8993e20f3ed",
+      "company": "江西省建材集团有限公司",
+      "updatedAt": "2026-12-22",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [],
+      "targetCohort": "2027届",
+      "companyType": "国企",
+      "industry": "制造业/化工与新材料",
+      "positions": "本次14个、共计18人。具体见官方公告及投递方式链接",
+      "city": "南昌",
+      "announcementUrl": "https://mp.weixin.qq.com/s/byKBHauW_Hw2fYu3WxWPZg",
+      "applyUrl": "https://v.wjx.cn/vm/m7gRYs0.aspx",
+      "status": "待投递",
+      "openAt": "2026/12/21"
+    },
+    {
+      "id": "9aef502c4f82",
+      "company": "中国能建东北院",
+      "updatedAt": "2026-12-22",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [],
+      "targetCohort": "2027届",
+      "companyType": "国企",
+      "industry": "房地产与建筑",
+      "positions": "详见投递页",
+      "city": "长春",
+      "announcementUrl": "https://mp.weixin.qq.com/s/tCaMCAEDQi4fpgSWwThcaw",
+      "applyUrl": "https://nepdi.zhaopin.com/joblist/index.html",
+      "status": "待投递",
+      "openAt": "2026/12/20"
+    },
+    {
+      "id": "245a8a59b4a3",
+      "company": "科华集团",
+      "updatedAt": "2026-12-22",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [],
+      "targetCohort": "2027届",
+      "companyType": "民营",
+      "industry": "房地产与建筑",
+      "positions": "详见投递页",
+      "city": "全国",
+      "announcementUrl": "https://mp.weixin.qq.com/s/K4bDwTkdw5ONnBtYp40K9g",
+      "applyUrl": "https://app.mokahr.com/campus-recruitment/kehua/92510#/page/%E6%A0%A1%E6%8B%9B%E8%81%8C%E4%BD%8D",
+      "status": "待投递",
+      "openAt": "2026/12/21"
+    },
+    {
+      "id": "d747c9eee99c",
+      "company": "博众精工",
+      "updatedAt": "2026-12-22",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [
+        "超多hc"
+      ],
+      "targetCohort": "2027届",
+      "companyType": "民营",
+      "industry": "制造业/智能制造与装备",
+      "positions": "储备干部、机械工程师、软件工程师、应用工程师、管培生、项目专员、关务专员、运营管培生、采购管培生",
+      "city": "苏州",
+      "announcementUrl": "https://mp.weixin.qq.com/s/oVQ78iNwIOERsNF6XGMwDQ",
+      "applyUrl": "https://bozhon3.zhiye.com/jobs?queryId=bd732905-661c-4fd9-b6bf-d4ba780ac9b4",
+      "status": "待投递",
+      "openAt": "2026/12/21"
+    },
+    {
+      "id": "f3829cecd727",
+      "company": "中工国际",
+      "updatedAt": "2026-12-22",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [],
+      "targetCohort": "2027届",
+      "companyType": "国企",
+      "industry": "房地产与建筑",
+      "positions": "下属各部门岗位、具体见官方公告及投递方式链接",
+      "city": "海外",
+      "announcementUrl": "https://mp.weixin.qq.com/s/E6NVb8DBuUu9Fx_ldP0rUA",
+      "applyUrl": "https://wecruit.hotjob.cn/SU64b4cfe82f9d24760ae8b80c/pb/school.html?orgCode=0/1298",
+      "status": "待投递",
+      "openAt": "2026/12/21"
+    },
+    {
+      "id": "148c6c723eaa",
+      "company": "科百特",
+      "updatedAt": "2026-12-22",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [
+        "超多hc"
+      ],
+      "targetCohort": "2027届",
+      "companyType": "民营",
+      "industry": "制造业/化工与新材料",
+      "positions": "销售工程师、工艺工程师、机械研发工程师、质量管理工程师、生产管理工程师、供应链管理工程师",
+      "city": "杭州",
+      "announcementUrl": "https://mp.weixin.qq.com/s/DM7kzOBhp36i6OzhW_yg0Q",
+      "applyUrl": "https://app.mokahr.com/campus-recruitment/cobetterfilter/141059?sourceToken=05456b0fe429e788a713cbf37ca12db7#/jobs?page=1&anchorName=jobsList",
+      "status": "待投递",
+      "openAt": "2026/12/21"
+    },
+    {
+      "id": "cd6f13a66340",
+      "company": "柏楚电子-热招岗位",
+      "updatedAt": "2026-12-22",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [],
+      "targetCohort": "2027届",
+      "companyType": "民营",
+      "industry": "制造业/电子半导体",
+      "positions": "详见投递页",
+      "city": "上海,南京,济南,武汉,佛山,深圳",
+      "announcementUrl": "https://mp.weixin.qq.com/s/TlizEx6wqnykY--5VxJvxw",
+      "applyUrl": "https://fscut.zhiye.com/campus/jobs",
+      "status": "待投递",
+      "openAt": "2026/12/21"
+    },
     {
       "id": "80b498ab4905",
       "company": "北京第七实验学校（平谷区国农港学校）教育集团四校联合招聘",
@@ -437,9 +663,9 @@
       "openAt": "2026/12/21"
     },
     {
-      "id": "8d729917064c",
+      "id": "048e30668df6",
       "company": "广药大药房",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "deadline": "招满为止",
       "type": "秋招",
       "typeTags": [
@@ -451,7 +677,7 @@
       "targetCohort": "2026届,2027届",
       "companyType": "国企",
       "industry": "医药与医疗",
-      "positions": "管培生:门店经营效能提升方向、销售门店运营方向、供应链管理方向、储备店经理",
+      "positions": "管培生：门店经营效能提升方向、销售/门店运营方向、供应链管理方向、储备店经理",
       "city": "广州,东莞,佛山,清远",
       "announcementUrl": "https://mp.weixin.qq.com/s/ACJDmCm0DX-rQ3_xRkJXig",
       "applyUrl": "https://mp.weixin.qq.com/s/ACJDmCm0DX-rQ3_xRkJXig",
@@ -459,9 +685,9 @@
       "openAt": "2026/12/18"
     },
     {
-      "id": "512f4e351c9d",
+      "id": "016cfa14d1c5",
       "company": "赛默飞 PPD",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "deadline": "2027-01-31",
       "type": "秋招",
       "typeTags": [
@@ -474,14 +700,14 @@
       "positions": "药学、制药、护理、生物、生命科学",
       "city": "北京,上海,广州",
       "announcementUrl": "https://mp.weixin.qq.com/s/6z_wxoR0XDaazNNxnd5z2g",
-      "applyUrl": "https://www.moseeker.com/position/index/pid/3512170?wechat_signature=MzA5MGUzMTJjYzIwMDMxYmJiZmJjN2RiNWQ0YzU4NGQ5ZmMzNDY0OA%3D%3D&hr_ref=gHz7vPNJrblHu_lmqojl-fqviL5hBVfFzcKuAnqtYSQ&sessionid=",
+      "applyUrl": "https://wx8d149ddda458bf4e.wx.moseeker.com/m/position/3512170?wechat_signature=MzA5MGUzMTJjYzIwMDMxYmJiZmJjN2RiNWQ0YzU4NGQ5ZmMzNDY0OA%3D%3D&hr_ref=gHz7vPNJrblHu_lmqojl-fqviL5hBVfFzcKuAnqtYSQ&sessionid=",
       "status": "待投递",
       "openAt": "2026/12/18"
     },
     {
-      "id": "7bef8157c89c",
+      "id": "b35b1e5442cc",
       "company": "HKC惠科-热招岗位",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "deadline": "招满为止",
       "type": "秋招",
       "typeTags": [
@@ -491,7 +717,7 @@
       "targetCohort": "2027届",
       "companyType": "民营",
       "industry": "制造业/电子半导体",
-      "positions": "工艺设备工程师、电子工程师、结构工程师、软件工程师、光学工程师、HR实习生、法务专员、营销工程师、工艺整合/良率提升、工艺工程、设备工程",
+      "positions": "工艺设备工程师、电子工程师、结构工程师、软件工程师、光学工程师、HR、实习生、法务专员、营销工程师、工艺整合、良率提升、工艺工程、设备工程",
       "city": "绵阳,重庆,深圳,成都",
       "announcementUrl": "https://mp.weixin.qq.com/s/bp-8LQNDWQJU-_X1FrKcHA",
       "applyUrl": "https://mp.weixin.qq.com/s/bp-8LQNDWQJU-_X1FrKcHA",
@@ -499,18 +725,18 @@
       "openAt": "2026/12/18"
     },
     {
-      "id": "a1100d085e1c",
+      "id": "f7f7280ede8d",
       "company": "国家外汇管理局直属事业单位(第二批)",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "deadline": "招满为止",
       "type": "秋招",
       "typeTags": [
         "秋招"
       ],
       "tags": [],
-      "targetCohort": "2027届",
+      "targetCohort": "2025届,2026届,2027届",
       "companyType": "事业单位",
-      "industry": "待分类",
+      "industry": "水利、环境和公共设施管理业",
       "positions": "详见投递页",
       "city": "北京",
       "announcementUrl": "https://www.mohrss.gov.cn/SYrlzyhshbzb/fwyd/SYkaoshizhaopin/zyhgjjgsydwgkzp/zpgg/202612/t20261218_603823.html",
@@ -519,9 +745,9 @@
       "openAt": ""
     },
     {
-      "id": "4684ecaeb3f7",
+      "id": "e212d3c97cc8",
       "company": "招商银行大连分行",
-      "updatedAt": "2026-12-20",
+      "updatedAt": "2026-12-21",
       "deadline": "2026-12-31",
       "type": "实习",
       "typeTags": [
@@ -537,6 +763,672 @@
       "applyUrl": "https://cmb-recruitment-mobile.paas.cmbchina.com/positionList/school?recruitmentTypeId=DF94FD6D-26D3-4A19-9E69-577C4BA1DE82&orgId=103167&sessionid=",
       "status": "待投递",
       "openAt": "2026/12/18"
+    },
+    {
+      "id": "48734c9fc0b4",
+      "company": "BMW集团",
+      "updatedAt": "2026-12-21",
+      "deadline": "2027-02-15",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [
+        "超多hc"
+      ],
+      "targetCohort": "2025届,2026届,2027届",
+      "companyType": "外企",
+      "industry": "制造业/汽车与新能源",
+      "positions": "BMW集团管理培训生项目",
+      "city": "上海,北京,沈阳",
+      "announcementUrl": "https://mp.weixin.qq.com/s/2bEjkegQguiD2eK45fynRQ",
+      "applyUrl": "https://mp.weixin.qq.com/s/2bEjkegQguiD2eK45fynRQ",
+      "status": "待投递",
+      "openAt": "2026/12/18"
+    },
+    {
+      "id": "48fd92a60fd1",
+      "company": "南通市教育局直属学校",
+      "updatedAt": "2026-12-21",
+      "deadline": "2026-12-26",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [
+        "超多hc"
+      ],
+      "targetCohort": "2027届",
+      "companyType": "事业单位",
+      "industry": "教育",
+      "positions": "具体岗位见官方公告及投递链接内附件",
+      "city": "南通",
+      "announcementUrl": "https://mp.weixin.qq.com/s/VtBDvqNSLDz0i7nPRlNS9g",
+      "applyUrl": "https://jyj.nantong.gov.cn/ntsjyj/gggs/content/b34dafbc-bf03-4a4a-9d08-d846f7404aa0.html",
+      "status": "待投递",
+      "openAt": "2026/12/17"
+    },
+    {
+      "id": "d499ec6bca2a",
+      "company": "民航浙江空管分局",
+      "updatedAt": "2026-12-21",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [],
+      "targetCohort": "2027届",
+      "companyType": "事业单位",
+      "industry": "物流与供应链",
+      "positions": "详见投递页",
+      "city": "杭州",
+      "announcementUrl": "https://mp.weixin.qq.com/s/vP6l-U9cqqXp6m8zi4judw",
+      "applyUrl": "https://mp.weixin.qq.com/s/vP6l-U9cqqXp6m8zi4judw",
+      "status": "待投递",
+      "openAt": "2026/12/17"
+    },
+    {
+      "id": "aacce808b128",
+      "company": "南外集团文化学校",
+      "updatedAt": "2026-12-21",
+      "deadline": "2026-12-23",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [],
+      "targetCohort": "2027届",
+      "companyType": "事业单位",
+      "industry": "教育",
+      "positions": "初中语文、初中道德与法制",
+      "city": "深圳",
+      "announcementUrl": "https://mp.weixin.qq.com/s/_3diOOE8ISRkZpWxwXrFQg",
+      "applyUrl": "https://mp.weixin.qq.com/s/_3diOOE8ISRkZpWxwXrFQg",
+      "status": "待投递",
+      "openAt": "2026/12/16"
+    },
+    {
+      "id": "5be5cc90f2c5",
+      "company": "中央广播电视总台",
+      "updatedAt": "2026-12-21",
+      "deadline": "2027-01-08",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [
+        "超多hc"
+      ],
+      "targetCohort": "2025届,2026届,2027届",
+      "companyType": "事业单位",
+      "industry": "信息技术/游戏与数字内容",
+      "positions": "此次共招聘135名工作人员、包括台本级100名、台属公司35名。具体岗位及相关要求详见投递方式链接",
+      "city": "北京",
+      "announcementUrl": "https://mp.weixin.qq.com/s/8AA14HOE_4uWNrsUsRnQdQ",
+      "applyUrl": "https://cmg2027.iguopin.com/job",
+      "status": "待投递",
+      "openAt": "2026/12/18"
+    },
+    {
+      "id": "4dcf7dd3b819",
+      "company": "广州智慧用电与城市照明技术有限公司",
+      "updatedAt": "2026-12-21",
+      "deadline": "2026-12-31",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [
+        "超多hc"
+      ],
+      "targetCohort": "2027届",
+      "companyType": "国企",
+      "industry": "房地产与建筑",
+      "positions": "详见投递页",
+      "city": "广州",
+      "announcementUrl": "https://mp.weixin.qq.com/s/RusyEAcBM-PRzMWG8ZPiGQ",
+      "applyUrl": "https://mp.weixin.qq.com/s/RusyEAcBM-PRzMWG8ZPiGQ",
+      "status": "待投递",
+      "openAt": "2026/12/17"
+    },
+    {
+      "id": "b546c14c70ed",
+      "company": "新北洋-热招岗位",
+      "updatedAt": "2026-12-21",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [
+        "超多hc"
+      ],
+      "targetCohort": "2027届",
+      "companyType": "国企",
+      "industry": "制造业/智能制造与装备",
+      "positions": "详见投递页",
+      "city": "威海",
+      "announcementUrl": "https://mp.weixin.qq.com/s/X2CwLAynOC5sagd5HiwV3Q",
+      "applyUrl": "https://campus.51job.com/snbc2027/about2.html",
+      "status": "待投递",
+      "openAt": "2026/12/18"
+    },
+    {
+      "id": "019c0f1e270e",
+      "company": "北电数智",
+      "updatedAt": "2026-12-21",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [],
+      "targetCohort": "2027届",
+      "companyType": "国企",
+      "industry": "制造业/电子半导体",
+      "positions": "详见投递页",
+      "city": "北京",
+      "announcementUrl": "https://mp.weixin.qq.com/s/QKzYudAiJuK5QH3Kw2OZMQ",
+      "applyUrl": "https://caz6yhvgk5z.jobs.feishu.cn/bedi",
+      "status": "待投递",
+      "openAt": "2026/12/17"
+    },
+    {
+      "id": "7e238fc27e3b",
+      "company": "淮北市交通投资控股集团有限公司及下属子公司",
+      "updatedAt": "2026-12-21",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [],
+      "targetCohort": "2026届",
+      "companyType": "国企",
+      "industry": "物流与供应链",
+      "positions": "详见投递页",
+      "city": "淮北",
+      "announcementUrl": "https://mp.weixin.qq.com/s/UjPF3DSf6OLajwxlXlmlhg",
+      "applyUrl": "https://www.xinanpta.cn/notice/detail?id=1161",
+      "status": "待投递",
+      "openAt": "2026/12/17"
+    },
+    {
+      "id": "feee4830073e",
+      "company": "恩智浦-岗位加更",
+      "updatedAt": "2026-12-21",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [
+        "超多hc"
+      ],
+      "targetCohort": "2027届",
+      "companyType": "外企",
+      "industry": "制造业/电子半导体",
+      "positions": "详见投递页",
+      "city": "上海,北京,深圳,天津",
+      "announcementUrl": "https://mp.weixin.qq.com/s/moLzHztLE_kUPq7838myzQ",
+      "applyUrl": "https://nxp.myworkdayjobs.com/zh-CN/careers?Location_Country=6cb77610a8a543aea2d6bc10457e35d4&workerSubType=98d67abaaa8a100fa367d5dbcc7c8ec8",
+      "status": "待投递",
+      "openAt": "2026/12/18"
+    },
+    {
+      "id": "147e7c75208b",
+      "company": "东方财富",
+      "updatedAt": "2026-12-21",
+      "deadline": "2026-12-31",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [],
+      "targetCohort": "2027届",
+      "companyType": "民营",
+      "industry": "银行与金融",
+      "positions": "详见投递页",
+      "city": "上海,北京,深圳,成都,南京,拉萨,福州,西安,济南,沈阳,郑州,扬州",
+      "announcementUrl": "https://mp.weixin.qq.com/s/DitTLzqCJOXI0nhnntdqzQ",
+      "applyUrl": "https://app.mokahr.com/campus-recruitment/eastmoney/92400#/jobs?keyword=&page=1&anchorName=jobsList&project%5B0%5D=100144007",
+      "status": "待投递",
+      "openAt": "2026/12/17"
+    },
+    {
+      "id": "2c9c5f12d6ed",
+      "company": "好未来学而思",
+      "updatedAt": "2026-12-21",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [],
+      "targetCohort": "2027届,2028届",
+      "companyType": "民营",
+      "industry": "教育",
+      "positions": "摩比个性化学习中心储备店长",
+      "city": "北京",
+      "announcementUrl": "https://mp.weixin.qq.com/s/e4vouVlY3fYiXaidiSPvOA",
+      "applyUrl": "https://app.mokahr.com/recommendation-apply/tal/128029?recommendCode=NTA2MbM#/job/066a86db-e1b5-4dc4-8e23-4356e75dd388?from=qrcode&isRecommendation=true",
+      "status": "待投递",
+      "openAt": "2026/12/17"
+    },
+    {
+      "id": "9a3bff2543a0",
+      "company": "南凌科技",
+      "updatedAt": "2026-12-21",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [
+        "超多hc"
+      ],
+      "targetCohort": "2027届",
+      "companyType": "民营",
+      "industry": "信息技术/互联网与人工智能",
+      "positions": "测试开发工程师、初级技术工程师、销售工程师、财务专员",
+      "city": "上海,深圳,北京",
+      "announcementUrl": "https://mp.weixin.qq.com/s/xf4SCZfkk0swkzo89VVs5Q",
+      "applyUrl": "https://mp.weixin.qq.com/s/xf4SCZfkk0swkzo89VVs5Q",
+      "status": "待投递",
+      "openAt": "2026/12/17"
+    },
+    {
+      "id": "f8b737b01995",
+      "company": "福耀集团-热招岗位",
+      "updatedAt": "2026-12-21",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [
+        "超多hc"
+      ],
+      "targetCohort": "2027届",
+      "companyType": "民营",
+      "industry": "制造业/汽车与新能源",
+      "positions": "详见投递页",
+      "city": "全国",
+      "announcementUrl": "https://mp.weixin.qq.com/s/RZx6ldaPKVo-g0KYZwE1Nw",
+      "applyUrl": "https://job.fuyaogroup.com/fuyao/position/index?projectId=6a752162d3d9c2792c84e535&recruitmentType=CAMPUSRECRUITMENT",
+      "status": "待投递",
+      "openAt": "2026/12/18"
+    },
+    {
+      "id": "742ed89e47b5",
+      "company": "中国证券业协会",
+      "updatedAt": "2026-12-21",
+      "deadline": "2027-01-03",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [],
+      "targetCohort": "2026届,2027届",
+      "companyType": "其他",
+      "industry": "水利、环境和公共设施管理业",
+      "positions": "详见投递页",
+      "city": "北京",
+      "announcementUrl": "https://mp.weixin.qq.com/s/gZVvQdLxiRfa-Q9li1-g3A",
+      "applyUrl": "https://sac2027campus.zhaopin.com",
+      "status": "待投递",
+      "openAt": "2026/12/16"
+    },
+    {
+      "id": "0dceb754bb7f",
+      "company": "中国证券投资者保护基金有限责任公司",
+      "updatedAt": "2026-12-21",
+      "deadline": "2027-01-06",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [],
+      "targetCohort": "2027届",
+      "companyType": "国企",
+      "industry": "银行与金融",
+      "positions": "详见投递页",
+      "city": "北京",
+      "announcementUrl": "https://mp.weixin.qq.com/s/fdl75Gs09Wqv7Z-kq8sAZg",
+      "applyUrl": "https://mp.weixin.qq.com/s/fdl75Gs09Wqv7Z-kq8sAZg",
+      "status": "待投递",
+      "openAt": "2026/12/16"
+    },
+    {
+      "id": "6d97e425d9f4",
+      "company": "歌尔-热招岗位",
+      "updatedAt": "2026-12-21",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [],
+      "targetCohort": "2027届",
+      "companyType": "民营",
+      "industry": "制造业/电子半导体",
+      "positions": "详见投递页",
+      "city": "上海,青岛,潍坊",
+      "announcementUrl": "https://mp.weixin.qq.com/s/mdnWquPaMiMQgdkgxt8a4g",
+      "applyUrl": "https://goertek.hotjob.cn",
+      "status": "待投递",
+      "openAt": "2026/12/18"
+    },
+    {
+      "id": "bd5f02f703e6",
+      "company": "万兴科技",
+      "updatedAt": "2026-12-21",
+      "deadline": "招满为止",
+      "type": "实习",
+      "typeTags": [
+        "实习"
+      ],
+      "tags": [],
+      "targetCohort": "2027届",
+      "companyType": "民营",
+      "industry": "信息技术/互联网与人工智能",
+      "positions": "详见投递页",
+      "city": "深圳,北京,长沙,杭州",
+      "announcementUrl": "https://mp.weixin.qq.com/s/akeVJDXl_bK4wBRcDjQ_FA",
+      "applyUrl": "https://wondersharecampus.zhiye.com/jobs?activityGuid=19581d65-4b02-4cb3-a35c-a7b8126d77e7",
+      "status": "待投递",
+      "openAt": "2026/12/18"
+    },
+    {
+      "id": "6c2e1f8e1f98",
+      "company": "招商银行合肥分行",
+      "updatedAt": "2026-12-21",
+      "deadline": "2026-12-31",
+      "type": "实习",
+      "typeTags": [
+        "实习"
+      ],
+      "tags": [],
+      "targetCohort": "2027届,2028届",
+      "companyType": "国企",
+      "industry": "银行与金融",
+      "positions": "详见投递页",
+      "city": "合肥,芜湖,淮南,马鞍山,淮北,安庆,六安",
+      "announcementUrl": "https://mp.weixin.qq.com/s/NvfuF9REF_VectSQUj8a-w",
+      "applyUrl": "https://cmb-recruitment-mobile.paas.cmbchina.com/positionList/school?recruitmentTypeId=DF94FD6D-26D3-4A19-9E69-577C4BA1DE82&orgId=104005&sessionid=",
+      "status": "待投递",
+      "openAt": "2026/12/18"
+    },
+    {
+      "id": "e05809b57069",
+      "company": "招商银行烟台分行",
+      "updatedAt": "2026-12-21",
+      "deadline": "2026-12-31",
+      "type": "实习",
+      "typeTags": [
+        "实习"
+      ],
+      "tags": [],
+      "targetCohort": "2027届,2028届",
+      "companyType": "国企",
+      "industry": "银行与金融",
+      "positions": "详见投递页",
+      "city": "烟台,威海",
+      "announcementUrl": "https://mp.weixin.qq.com/s/r3LEMeFCpxydBARmFm5k6A",
+      "applyUrl": "https://cmb-recruitment-mobile.paas.cmbchina.com/positionList/school?recruitmentTypeId=DF94FD6D-26D3-4A19-9E69-577C4BA1DE82&orgId=103736&sessionid=",
+      "status": "待投递",
+      "openAt": "2026/12/18"
+    },
+    {
+      "id": "bcca85c9ae46",
+      "company": "熊猫布布",
+      "updatedAt": "2026-12-21",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [
+        "超多hc"
+      ],
+      "targetCohort": "2027届",
+      "companyType": "民营",
+      "industry": "品牌与消费",
+      "positions": "产品管培生、产品营销管培生、营销管培生、渠道管培生、电商运营管培生、小红书内容营销管培生",
+      "city": "广州",
+      "announcementUrl": "https://www.xiaohongshu.com/explore/6b220235000000000d00643a?xsec_token=CBWcXDlmJ2BvCECAZI2JrBzxXZtmrdyLm1AwPXjjtXf0E=&xsec_source=app_share",
+      "applyUrl": "https://www.xiaohongshu.com/explore/6b220235000000000d00643a?xsec_token=CBWcXDlmJ2BvCECAZI2JrBzxXZtmrdyLm1AwPXjjtXf0E=&xsec_source=app_share",
+      "status": "待投递",
+      "openAt": ""
+    },
+    {
+      "id": "9190a8f5fb0f",
+      "company": "福建漳龙集团有限公司",
+      "updatedAt": "2026-12-21",
+      "deadline": "2026-12-21",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [],
+      "targetCohort": "2025届,2026届",
+      "companyType": "国企",
+      "industry": "待分类",
+      "positions": "详见投递页",
+      "city": "香港",
+      "announcementUrl": "https://www.zzrcrs.com/portal/exam/examArticle2/614133485464064000",
+      "applyUrl": "https://www.zzrcrs.com/portal/exam/examInfo/614133092734603264",
+      "status": "待投递",
+      "openAt": ""
+    },
+    {
+      "id": "19e9444cea64",
+      "company": "中国移动",
+      "updatedAt": "2026-12-21",
+      "deadline": "2027-01-10",
+      "type": "实习",
+      "typeTags": [
+        "实习"
+      ],
+      "tags": [],
+      "targetCohort": "2027届,2028届",
+      "companyType": "国企",
+      "industry": "制造业/电子半导体",
+      "positions": "行业研究、软件开发、UI设计",
+      "city": "全国",
+      "announcementUrl": "https://mp.weixin.qq.com/s/ARPk8d418Xj1MGm9bpwZKQ",
+      "applyUrl": "https://aihuanxin.cn/honghu/#/practiceApply?id=2130930977235935233",
+      "status": "待投递",
+      "openAt": "2026/12/16"
+    },
+    {
+      "id": "4d2cea8a8b22",
+      "company": "乐读",
+      "updatedAt": "2026-12-21",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [],
+      "targetCohort": "2027届",
+      "companyType": "民营",
+      "industry": "教育",
+      "positions": "专职教师岗、全职双岗",
+      "city": "北京,上海,广州,深圳,南京,杭州,天津,重庆,西安,武汉,成都,沈阳",
+      "announcementUrl": "https://mp.weixin.qq.com/s/5dTJvYgTBYLrjlsvX0d2HQ",
+      "applyUrl": "https://mrc9aj5k.jsjform.com/f/SjQ8WQ",
+      "status": "待投递",
+      "openAt": "2026/12/15"
+    },
+    {
+      "id": "48aae8c53030",
+      "company": "北京市中医药研究所",
+      "updatedAt": "2026-12-21",
+      "deadline": "2026-12-29",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [
+        "超多hc"
+      ],
+      "targetCohort": "2026届,2027届",
+      "companyType": "事业单位",
+      "industry": "科学研究和技术服务业",
+      "positions": "详见投递页",
+      "city": "北京",
+      "announcementUrl": "https://rsj.beijing.gov.cn/xxgk/gkzp/202612/t20261216_4995475.html",
+      "applyUrl": "https://www.jobmd.cn/company/job/2701687.htm",
+      "status": "待投递",
+      "openAt": ""
+    },
+    {
+      "id": "9e7f334177be",
+      "company": "时代未来能源",
+      "updatedAt": "2026-12-21",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [],
+      "targetCohort": "2027届",
+      "companyType": "民营",
+      "industry": "制造业/化工与新材料",
+      "positions": "海外销售工程师、国内销售工程师、嵌入式软件开发工程师、云平台软件开发工程师、电气工程师、单板硬件工程师、售前技术支持工程师、产品测试认证工程师、结构工程师、研发项目管理工程师、工程交付工程师",
+      "city": "苏州",
+      "announcementUrl": "https://mp.weixin.qq.com/s/6KuCP2ZZ7kKmRV0ib1MIoA",
+      "applyUrl": "https://ultura-charging.catl.com/campus-recruitment#recruit",
+      "status": "待投递",
+      "openAt": "2026/12/15"
+    },
+    {
+      "id": "1fee164a00af",
+      "company": "昕特玛",
+      "updatedAt": "2026-12-21",
+      "deadline": "2027-07-31",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [
+        "超多hc"
+      ],
+      "targetCohort": "2025届,2026届,2027届",
+      "companyType": "外企",
+      "industry": "制造业/化工与新材料",
+      "positions": "管理培训生",
+      "city": "上海",
+      "announcementUrl": "https://mp.weixin.qq.com/s/JyDqOZphRXFgJBQE7ACrqg",
+      "applyUrl": "https://mp.weixin.qq.com/s/JyDqOZphRXFgJBQE7ACrqg",
+      "status": "待投递",
+      "openAt": "2026/12/15"
+    },
+    {
+      "id": "9515bc6d9c67",
+      "company": "眉山兴眉投资集团有限公司",
+      "updatedAt": "2026-12-21",
+      "deadline": "2026-12-29",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [],
+      "targetCohort": "2025届,2026届",
+      "companyType": "国企",
+      "industry": "待分类",
+      "positions": "详见投递页",
+      "city": "眉山",
+      "announcementUrl": "https://www.msgtjt.cn/hr/job",
+      "applyUrl": "https://www.msgtjt.cn/hr/job",
+      "status": "待投递",
+      "openAt": ""
+    },
+    {
+      "id": "14649fef34ed",
+      "company": "自然资源部第四海洋研究所",
+      "updatedAt": "2026-12-21",
+      "deadline": "2026-12-31",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [],
+      "targetCohort": "2026届",
+      "companyType": "事业单位",
+      "industry": "科学研究和技术服务业",
+      "positions": "海洋动力数值模拟研究岗海洋科学、港口、海岸及近海工程、水力学及河流动力学、流体力学、计算数学、应用数学",
+      "city": "北海",
+      "announcementUrl": "https://bh.gxrc.com/Article/info/73593738-93f6-4692-93fb-8bf9b858697d",
+      "applyUrl": "https://bh.gxrc.com/Article/info/73593738-93f6-4692-93fb-8bf9b858697d",
+      "status": "待投递",
+      "openAt": ""
+    },
+    {
+      "id": "924d2d06dfa4",
+      "company": "西安西北有色地质研究院",
+      "updatedAt": "2026-12-21",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [
+        "超多hc"
+      ],
+      "targetCohort": "2027届",
+      "companyType": "国企",
+      "industry": "制造业/化工与新材料",
+      "positions": "详见投递页",
+      "city": "西安",
+      "announcementUrl": "https://mp.weixin.qq.com/s/7_25xhrlogf7WS41awr6gw",
+      "applyUrl": "https://mp.weixin.qq.com/s/7_25xhrlogf7WS41awr6gw",
+      "status": "待投递",
+      "openAt": "2026/12/9"
+    },
+    {
+      "id": "547078c48ad5",
+      "company": "诺和诺德",
+      "updatedAt": "2026-12-21",
+      "deadline": "2026-12-27",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [
+        "hot"
+      ],
+      "targetCohort": "2026届,2027届",
+      "companyType": "外企",
+      "industry": "医药与医疗",
+      "positions": "国际管理培训生",
+      "city": "北京",
+      "announcementUrl": "https://mp.weixin.qq.com/s/TnW60U2ADpRNYOOgZbXeSQ",
+      "applyUrl": "https://careers.novonordisk.com/job/Beijing-IO-Business-Graduate-China-Beij/1465775433",
+      "status": "待投递",
+      "openAt": "2026/12/16"
+    },
+    {
+      "id": "dfb98c8251e7",
+      "company": "黎明化工研究设计院",
+      "updatedAt": "2026-12-21",
+      "deadline": "招满为止",
+      "type": "秋招",
+      "typeTags": [
+        "秋招"
+      ],
+      "tags": [],
+      "targetCohort": "2027届",
+      "companyType": "国企",
+      "industry": "制造业/化工与新材料",
+      "positions": "详见投递页",
+      "city": "洛阳",
+      "announcementUrl": "https://mp.weixin.qq.com/s/dPkyxO-8Tptw0GalTpfAJQ",
+      "applyUrl": "https://sinochem.hotjob.cn/SU611a641a0dcad4106f04950e/mc/position/campus?sharePostKey=8202d9464f8845f29ed7ddaf60c7d739",
+      "status": "待投递",
+      "openAt": "2026/12/15"
     },
     {
       "id": "cbe5be41c775",
@@ -997,112 +1889,6 @@
       "openAt": "2026/12/4"
     },
     {
-      "id": "d93bf47d1f78",
-      "company": "BMW集团",
-      "updatedAt": "2026-12-19",
-      "deadline": "招满为止",
-      "type": "秋招",
-      "typeTags": [
-        "秋招"
-      ],
-      "tags": [
-        "超多hc"
-      ],
-      "targetCohort": "2027届",
-      "companyType": "外企",
-      "industry": "制造业/汽车与新能源",
-      "positions": "BMW集团管理培训生项目",
-      "city": "上海,北京,沈阳",
-      "announcementUrl": "https://mp.weixin.qq.com/s/2bEjkegQguiD2eK45fynRQ",
-      "applyUrl": "https://mp.weixin.qq.com/s/2bEjkegQguiD2eK45fynRQ",
-      "status": "待投递",
-      "openAt": "2026/12/18"
-    },
-    {
-      "id": "9f2b39617031",
-      "company": "南通市教育局直属学校",
-      "updatedAt": "2026-12-19",
-      "deadline": "招满为止",
-      "type": "秋招",
-      "typeTags": [
-        "秋招"
-      ],
-      "tags": [
-        "超多hc"
-      ],
-      "targetCohort": "2027届",
-      "companyType": "事业单位",
-      "industry": "教育",
-      "positions": "具体岗位见官方公告及投递链接内附件",
-      "city": "南通",
-      "announcementUrl": "https://mp.weixin.qq.com/s/VtBDvqNSLDz0i7nPRlNS9g",
-      "applyUrl": "https://jyj.nantong.gov.cn/ntsjyj/gggs/content/b34dafbc-bf03-4a4a-9d08-d846f7404aa0.html",
-      "status": "待投递",
-      "openAt": "2026/12/17"
-    },
-    {
-      "id": "9e61f84f2df8",
-      "company": "民航浙江空管分局",
-      "updatedAt": "2026-12-19",
-      "deadline": "招满为止",
-      "type": "秋招",
-      "typeTags": [
-        "秋招"
-      ],
-      "tags": [],
-      "targetCohort": "2027届",
-      "companyType": "事业单位",
-      "industry": "物流与供应链",
-      "positions": "详见投递页",
-      "city": "杭州",
-      "announcementUrl": "https://mp.weixin.qq.com/s/vP6l-U9cqqXp6m8zi4judw",
-      "applyUrl": "https://mp.weixin.qq.com/s/vP6l-U9cqqXp6m8zi4judw",
-      "status": "待投递",
-      "openAt": "2026/12/17"
-    },
-    {
-      "id": "d99fa545cd4d",
-      "company": "南外集团文化学校",
-      "updatedAt": "2026-12-19",
-      "deadline": "招满为止",
-      "type": "秋招",
-      "typeTags": [
-        "秋招"
-      ],
-      "tags": [],
-      "targetCohort": "2027届",
-      "companyType": "事业单位",
-      "industry": "教育",
-      "positions": "初中语文、初中道德与法制",
-      "city": "深圳",
-      "announcementUrl": "https://mp.weixin.qq.com/s/_3diOOE8ISRkZpWxwXrFQg",
-      "applyUrl": "https://mp.weixin.qq.com/s/_3diOOE8ISRkZpWxwXrFQg",
-      "status": "待投递",
-      "openAt": "2026/12/16"
-    },
-    {
-      "id": "ac6aae9e25bd",
-      "company": "中央广播电视总台",
-      "updatedAt": "2026-12-19",
-      "deadline": "招满为止",
-      "type": "秋招",
-      "typeTags": [
-        "秋招"
-      ],
-      "tags": [
-        "超多hc"
-      ],
-      "targetCohort": "2027届",
-      "companyType": "事业单位",
-      "industry": "信息技术/游戏与数字内容",
-      "positions": "此次共招聘135名工作人员、包括台本级100名、台属公司35名。具体岗位及相关要求详见投递方式链接",
-      "city": "北京",
-      "announcementUrl": "https://mp.weixin.qq.com/s/8AA14HOE_4uWNrsUsRnQdQ",
-      "applyUrl": "https://cmg2027.iguopin.com/job",
-      "status": "待投递",
-      "openAt": "2026/12/18"
-    },
-    {
       "id": "834cff0ef3e3",
       "company": "巨化集团",
       "updatedAt": "2026-12-19",
@@ -1143,216 +1929,6 @@
       "openAt": "2026/12/17"
     },
     {
-      "id": "51e1a8af815e",
-      "company": "广州智慧用电与城市照明技术有限公司",
-      "updatedAt": "2026-12-19",
-      "deadline": "招满为止",
-      "type": "秋招",
-      "typeTags": [
-        "秋招"
-      ],
-      "tags": [
-        "超多hc"
-      ],
-      "targetCohort": "2027届",
-      "companyType": "国企",
-      "industry": "房地产与建筑",
-      "positions": "详见投递页",
-      "city": "广州",
-      "announcementUrl": "https://mp.weixin.qq.com/s/RusyEAcBM-PRzMWG8ZPiGQ",
-      "applyUrl": "https://mp.weixin.qq.com/s/RusyEAcBM-PRzMWG8ZPiGQ",
-      "status": "待投递",
-      "openAt": "2026/12/17"
-    },
-    {
-      "id": "98b64674e79f",
-      "company": "新北洋-热招岗位",
-      "updatedAt": "2026-12-19",
-      "deadline": "招满为止",
-      "type": "秋招",
-      "typeTags": [
-        "秋招"
-      ],
-      "tags": [
-        "超多hc"
-      ],
-      "targetCohort": "2027届",
-      "companyType": "国企",
-      "industry": "制造业/智能制造与装备",
-      "positions": "详见投递页",
-      "city": "威海",
-      "announcementUrl": "https://mp.weixin.qq.com/s/X2CwLAynOC5sagd5HiwV3Q",
-      "applyUrl": "https://campus.51job.com/snbc2027/about2.html",
-      "status": "待投递",
-      "openAt": "2026/12/18"
-    },
-    {
-      "id": "702e93d3d633",
-      "company": "北电数智",
-      "updatedAt": "2026-12-19",
-      "deadline": "招满为止",
-      "type": "秋招",
-      "typeTags": [
-        "秋招"
-      ],
-      "tags": [],
-      "targetCohort": "2027届",
-      "companyType": "国企",
-      "industry": "制造业/电子半导体",
-      "positions": "详见投递页",
-      "city": "北京",
-      "announcementUrl": "https://mp.weixin.qq.com/s/QKzYudAiJuK5QH3Kw2OZMQ",
-      "applyUrl": "https://caz6yhvgk5z.jobs.feishu.cn/bedi",
-      "status": "待投递",
-      "openAt": "2026/12/17"
-    },
-    {
-      "id": "aee1532ed37a",
-      "company": "淮北市交通投资控股集团有限公司及下属子公司",
-      "updatedAt": "2026-12-19",
-      "deadline": "招满为止",
-      "type": "秋招",
-      "typeTags": [
-        "秋招"
-      ],
-      "tags": [],
-      "targetCohort": "2027届",
-      "companyType": "国企",
-      "industry": "物流与供应链",
-      "positions": "详见投递页",
-      "city": "淮北",
-      "announcementUrl": "https://mp.weixin.qq.com/s/UjPF3DSf6OLajwxlXlmlhg",
-      "applyUrl": "https://www.xinanpta.cn/notice/detail?id=1161",
-      "status": "待投递",
-      "openAt": "2026/12/17"
-    },
-    {
-      "id": "02fd1bab8039",
-      "company": "恩智浦-岗位加更",
-      "updatedAt": "2026-12-19",
-      "deadline": "招满为止",
-      "type": "秋招",
-      "typeTags": [
-        "秋招"
-      ],
-      "tags": [
-        "超多hc"
-      ],
-      "targetCohort": "2027届",
-      "companyType": "外企",
-      "industry": "制造业/电子半导体",
-      "positions": "详见投递页",
-      "city": "上海,北京,深圳,天津",
-      "announcementUrl": "https://mp.weixin.qq.com/s/moLzHztLE_kUPq7838myzQ",
-      "applyUrl": "https://nxp.myworkdayjobs.com/zh-CN/careers?Location_Country=6cb77610a8a543aea2d6bc10457e35d4&workerSubType=98d67abaaa8a100fa367d5dbcc7c8ec8",
-      "status": "待投递",
-      "openAt": "2026/12/18"
-    },
-    {
-      "id": "fe23a9e7f27b",
-      "company": "东方财富",
-      "updatedAt": "2026-12-19",
-      "deadline": "招满为止",
-      "type": "秋招",
-      "typeTags": [
-        "秋招"
-      ],
-      "tags": [],
-      "targetCohort": "2027届",
-      "companyType": "民营",
-      "industry": "银行与金融",
-      "positions": "详见投递页",
-      "city": "上海,北京,深圳,成都,南京,拉萨,福州,西安,济南,沈阳,郑州,扬州",
-      "announcementUrl": "https://mp.weixin.qq.com/s/DitTLzqCJOXI0nhnntdqzQ",
-      "applyUrl": "https://app.mokahr.com/campus-recruitment/eastmoney/92400#/jobs?keyword=&page=1&anchorName=jobsList&project[0]=100144007",
-      "status": "待投递",
-      "openAt": "2026/12/17"
-    },
-    {
-      "id": "53ad4804653c",
-      "company": "好未来学而思",
-      "updatedAt": "2026-12-19",
-      "deadline": "招满为止",
-      "type": "秋招",
-      "typeTags": [
-        "秋招"
-      ],
-      "tags": [],
-      "targetCohort": "2027届",
-      "companyType": "民营",
-      "industry": "教育",
-      "positions": "摩比个性化学习中心储备店长",
-      "city": "北京",
-      "announcementUrl": "https://mp.weixin.qq.com/s/e4vouVlY3fYiXaidiSPvOA",
-      "applyUrl": "https://app.mokahr.com/recommendation-apply/tal/128029?recommendCode=NTA2MbM#/job/066a86db-e1b5-4dc4-8e23-4356e75dd388?from=qrcode&isRecommendation=true",
-      "status": "待投递",
-      "openAt": "2026/12/17"
-    },
-    {
-      "id": "018304c6962f",
-      "company": "南凌科技",
-      "updatedAt": "2026-12-19",
-      "deadline": "招满为止",
-      "type": "秋招",
-      "typeTags": [
-        "秋招"
-      ],
-      "tags": [
-        "超多hc"
-      ],
-      "targetCohort": "2027届",
-      "companyType": "民营",
-      "industry": "信息技术/互联网与人工智能",
-      "positions": "测试开发工程师、初级技术工程师、销售工程师、财务专员",
-      "city": "上海,深圳,北京",
-      "announcementUrl": "https://mp.weixin.qq.com/s/xf4SCZfkk0swkzo89VVs5Q",
-      "applyUrl": "https://mp.weixin.qq.com/s/xf4SCZfkk0swkzo89VVs5Q",
-      "status": "待投递",
-      "openAt": "2026/12/17"
-    },
-    {
-      "id": "711e95fb7e40",
-      "company": "福耀集团-热招岗位",
-      "updatedAt": "2026-12-19",
-      "deadline": "招满为止",
-      "type": "秋招",
-      "typeTags": [
-        "秋招"
-      ],
-      "tags": [
-        "超多hc"
-      ],
-      "targetCohort": "2027届",
-      "companyType": "民营",
-      "industry": "制造业/汽车与新能源",
-      "positions": "详见投递页",
-      "city": "全国",
-      "announcementUrl": "https://mp.weixin.qq.com/s/RZx6ldaPKVo-g0KYZwE1Nw",
-      "applyUrl": "https://job.fuyaogroup.com/fuyao/position/index?projectId=6a752162d3d9c2792c84e535&recruitmentType=CAMPUSRECRUITMENT",
-      "status": "待投递",
-      "openAt": "2026/12/18"
-    },
-    {
-      "id": "e5bd662c34c4",
-      "company": "中国证券业协会",
-      "updatedAt": "2026-12-19",
-      "deadline": "招满为止",
-      "type": "秋招",
-      "typeTags": [
-        "秋招"
-      ],
-      "tags": [],
-      "targetCohort": "2027届",
-      "companyType": "其他",
-      "industry": "待分类",
-      "positions": "详见投递页",
-      "city": "北京",
-      "announcementUrl": "https://mp.weixin.qq.com/s/gZVvQdLxiRfa-Q9li1-g3A",
-      "applyUrl": "https://sac2027campus.zhaopin.com",
-      "status": "待投递",
-      "openAt": "2026/12/16"
-    },
-    {
       "id": "474354af887f",
       "company": "中国航空研究院/航空工业智航院",
       "updatedAt": "2026-12-19",
@@ -1373,66 +1949,6 @@
       "openAt": "2026/12/17"
     },
     {
-      "id": "2d43956d3dee",
-      "company": "中国证券投资者保护基金有限责任公司",
-      "updatedAt": "2026-12-19",
-      "deadline": "招满为止",
-      "type": "秋招",
-      "typeTags": [
-        "秋招"
-      ],
-      "tags": [],
-      "targetCohort": "2027届",
-      "companyType": "国企",
-      "industry": "银行与金融",
-      "positions": "详见投递页",
-      "city": "北京",
-      "announcementUrl": "https://mp.weixin.qq.com/s/fdl75Gs09Wqv7Z-kq8sAZg",
-      "applyUrl": "https://mp.weixin.qq.com/s/fdl75Gs09Wqv7Z-kq8sAZg",
-      "status": "待投递",
-      "openAt": "2026/12/16"
-    },
-    {
-      "id": "1e0dec0c4dc9",
-      "company": "歌尔-热招岗位",
-      "updatedAt": "2026-12-19",
-      "deadline": "招满为止",
-      "type": "秋招",
-      "typeTags": [
-        "秋招"
-      ],
-      "tags": [],
-      "targetCohort": "2027届",
-      "companyType": "民营",
-      "industry": "制造业/电子半导体",
-      "positions": "详见投递页",
-      "city": "上海,青岛,潍坊",
-      "announcementUrl": "https://mp.weixin.qq.com/s/mdnWquPaMiMQgdkgxt8a4g",
-      "applyUrl": "https://goertek.hotjob.cn",
-      "status": "待投递",
-      "openAt": "2026/12/18"
-    },
-    {
-      "id": "35e77c004c9e",
-      "company": "万兴科技",
-      "updatedAt": "2026-12-19",
-      "deadline": "招满为止",
-      "type": "实习",
-      "typeTags": [
-        "实习"
-      ],
-      "tags": [],
-      "targetCohort": "2027届",
-      "companyType": "民营",
-      "industry": "信息技术/互联网与人工智能",
-      "positions": "详见投递页",
-      "city": "深圳,北京,长沙,杭州",
-      "announcementUrl": "https://mp.weixin.qq.com/s/akeVJDXl_bK4wBRcDjQ_FA",
-      "applyUrl": "https://wondersharecampus.zhiye.com/jobs?activityGuid=19581d65-4b02-4cb3-a35c-a7b8126d77e7",
-      "status": "待投递",
-      "openAt": "2026/12/18"
-    },
-    {
       "id": "d894d5b60c0e",
       "company": "招商银行武汉分行",
       "updatedAt": "2026-12-19",
@@ -1449,46 +1965,6 @@
       "city": "武汉,黄石,宜昌,孝感,襄阳,黄冈,十堰,荆州",
       "announcementUrl": "https://mp.weixin.qq.com/s/S8BN-KdRyUUvSui2g-ZBhQ",
       "applyUrl": "https://cmb-recruitment-mobile.paas.cmbchina.com/positionList/school?recruitmentTypeId=DF94FD6D-26D3-4A19-9E69-577C4BA1DE82&orgId=102258&sessionid=",
-      "status": "待投递",
-      "openAt": "2026/12/18"
-    },
-    {
-      "id": "05a287b35fcb",
-      "company": "招商银行合肥分行",
-      "updatedAt": "2026-12-19",
-      "deadline": "招满为止",
-      "type": "实习",
-      "typeTags": [
-        "实习"
-      ],
-      "tags": [],
-      "targetCohort": "2027届",
-      "companyType": "国企",
-      "industry": "银行与金融",
-      "positions": "详见投递页",
-      "city": "合肥,芜湖,淮南,马鞍山,淮北,安庆,六安",
-      "announcementUrl": "https://mp.weixin.qq.com/s/NvfuF9REF_VectSQUj8a-w",
-      "applyUrl": "https://cmb-recruitment-mobile.paas.cmbchina.com/positionList/school?recruitmentTypeId=DF94FD6D-26D3-4A19-9E69-577C4BA1DE82&orgId=104005&sessionid=",
-      "status": "待投递",
-      "openAt": "2026/12/18"
-    },
-    {
-      "id": "fca0dea85e7e",
-      "company": "招商银行烟台分行",
-      "updatedAt": "2026-12-19",
-      "deadline": "招满为止",
-      "type": "实习",
-      "typeTags": [
-        "实习"
-      ],
-      "tags": [],
-      "targetCohort": "2027届",
-      "companyType": "国企",
-      "industry": "银行与金融",
-      "positions": "详见投递页",
-      "city": "烟台,威海",
-      "announcementUrl": "https://mp.weixin.qq.com/s/r3LEMeFCpxydBARmFm5k6A",
-      "applyUrl": "https://cmb-recruitment-mobile.paas.cmbchina.com/positionList/school?recruitmentTypeId=DF94FD6D-26D3-4A19-9E69-577C4BA1DE82&orgId=103736&sessionid=",
       "status": "待投递",
       "openAt": "2026/12/18"
     },
@@ -1613,48 +2089,6 @@
       "city": "广州,深圳",
       "announcementUrl": "https://job.hust.edu.cn/zpinfo1/2411641.htm",
       "applyUrl": "https://job.hust.edu.cn/zpinfo1/2411641.htm",
-      "status": "待投递",
-      "openAt": ""
-    },
-    {
-      "id": "6f01b4bcc798",
-      "company": "熊猫布布",
-      "updatedAt": "2026-12-18",
-      "deadline": "招满为止",
-      "type": "秋招",
-      "typeTags": [
-        "秋招"
-      ],
-      "tags": [
-        "超多hc"
-      ],
-      "targetCohort": "2027届",
-      "companyType": "民营",
-      "industry": "品牌与消费",
-      "positions": "产品管培生、产品营销管培生、营销管培生、渠道管培生、电商运营、管培生、小红书内容营销管培生",
-      "city": "广州",
-      "announcementUrl": "https://www.xiaohongshu.com/explore/6b220235000000000d00643a?xsec_token=CBWcXDlmJ2BvCECAZI2JrBzxXZtmrdyLm1AwPXjjtXf0E=&xsec_source=app_share",
-      "applyUrl": "https://www.xiaohongshu.com/explore/6b220235000000000d00643a?xsec_token=CBWcXDlmJ2BvCECAZI2JrBzxXZtmrdyLm1AwPXjjtXf0E=&xsec_source=app_share",
-      "status": "待投递",
-      "openAt": ""
-    },
-    {
-      "id": "d604be475b72",
-      "company": "福建漳龙集团有限公司",
-      "updatedAt": "2026-12-18",
-      "deadline": "2026-12-21",
-      "type": "秋招",
-      "typeTags": [
-        "秋招"
-      ],
-      "tags": [],
-      "targetCohort": "2025届,2026届",
-      "companyType": "国企",
-      "industry": "待分类",
-      "positions": "详见投递页",
-      "city": "香港",
-      "announcementUrl": "https://www.zzrcrs.com/portal/exam/examArticle2/614133485464064000",
-      "applyUrl": "https://www.zzrcrs.com/portal/exam/examInfo/614133092734603264",
       "status": "待投递",
       "openAt": ""
     },
